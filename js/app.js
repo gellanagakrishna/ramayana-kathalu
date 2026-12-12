@@ -57,12 +57,39 @@
     synth.addEventListener && synth.addEventListener("voiceschanged", refreshVoices);
   }
   function voiceFor(lang) {
-    const pref = lang === "te" ? ["te-IN", "te"] : ["en-IN", "en-US", "en-GB", "en"];
-    for (const code of pref) {
+    if (synth && !voices.length) voices = synth.getVoices();
+    if (lang === "te") {
+      return voices.find((x) => x.lang && x.lang.replace("_", "-").toLowerCase().startsWith("te")) ||
+        voices.find((x) => /telugu/i.test(x.name)) || null;
+    }
+    for (const code of ["en-IN", "en-US", "en-GB", "en"]) {
       const v = voices.find((x) => x.lang && x.lang.replace("_", "-").toLowerCase().startsWith(code.toLowerCase()));
       if (v) return v;
     }
     return null;
+  }
+  const isEdge = /Edg\//.test(navigator.userAgent);
+  const isWindows = /Windows/.test(navigator.userAgent);
+  function noTeluguHelp() {
+    if (isWindows && !isEdge) return "This browser has no Telugu voice. On Windows, open this page in Microsoft Edge (it has Telugu voices built in), or tap \"Listen in English\". You can also use 📖 storyteller mode and read it yourself.";
+    if (isWindows) return "No Telugu voice found. In Edge, Telugu voices are online voices, so check your internet connection and reload. Or tap \"Listen in English\".";
+    return "No Telugu voice found on this device. On Android, install Telugu in Settings → Text-to-speech (Google). On iPhone/iPad, Telugu read-aloud isn't available yet. Tap \"Listen in English\", or use 📖 storyteller mode.";
+  }
+  function showSoundProblem(msg) {
+    const note = $("#voice-note");
+    if (!note) { alert(msg); return; }
+    note.textContent = "🔇 " + msg;
+    note.classList.add("warn");
+    note.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+  // Chrome stops long speech after ~15s and can get stuck; nudging it with resume() keeps it alive.
+  let keepAlive = null;
+  function startKeepAlive() {
+    clearInterval(keepAlive);
+    keepAlive = setInterval(() => {
+      if (!speaking) { clearInterval(keepAlive); return; }
+      if (!speaking.paused && synth.speaking) synth.resume();
+    }, 8000);
   }
   function speakable(text) {
     return text.replace(/\[[^\]]*\]/g, " ").replace(/[“”"]/g, "").replace(/\s+/g, " ").trim();
@@ -75,14 +102,16 @@
 
   function stopSpeech() {
     if (synth) synth.cancel();
+    clearInterval(keepAlive);
     speaking = null;
     document.querySelectorAll(".story p.now").forEach((el) => el.classList.remove("now"));
     updatePlayer();
   }
 
   function startSpeech(lang) {
-    if (!synth) return;
+    if (!synth) { showSoundProblem("This browser can't read aloud. Try Chrome or Edge, or use 📖 storyteller mode."); return; }
     stopSpeech();
+    if (lang === "te" && !voiceFor("te")) { showSoundProblem(noTeluguHelp()); return; }
     const story = current();
     const paras = lang === "te" ? story.listen.te : story.listen.en;
     const queue = [];
@@ -91,8 +120,18 @@
     });
     speaking = { lang, queue, idx: 0, paused: false };
     if (lang === "en") showEnglish(true);
+    startKeepAlive();
     speakNext();
     updatePlayer();
+    // If nothing starts within a few seconds, say so instead of staying silent.
+    const started = speaking;
+    setTimeout(() => {
+      if (speaking === started && speaking && !speaking.started) {
+        stopSpeech();
+        showSoundProblem(lang === "te" ? noTeluguHelp()
+          : "The device didn't start speaking. Check the volume and that the tab isn't muted, then try again. Restarting the browser can help too.");
+      }
+    }, 4000);
   }
 
   function speakNext() {
@@ -104,7 +143,12 @@
     u.lang = speaking.lang === "te" ? "te-IN" : (v ? v.lang : "en-US");
     if (v) u.voice = v;
     u.rate = rate;
-    u.onstart = () => highlight(speaking && speaking.lang, item.pi);
+    u.onstart = () => {
+      if (speaking) speaking.started = true;
+      const note = $("#voice-note");
+      if (note && note.classList.contains("warn")) { note.classList.remove("warn"); updateVoiceNote(); }
+      highlight(speaking && speaking.lang, item.pi);
+    };
     u.onend = () => {
       if (!speaking) return;
       speaking.idx += 1;
@@ -115,7 +159,11 @@
     };
     u.onerror = (e) => {
       if (e.error === "interrupted" || e.error === "canceled") return;
+      const lang = speaking && speaking.lang;
       stopSpeech();
+      showSoundProblem(e.error === "language-unavailable" || e.error === "voice-unavailable" || lang === "te"
+        ? noTeluguHelp()
+        : "Read-aloud stopped with an error (" + e.error + "). Please try again.");
     };
     synth.speak(u);
   }
@@ -152,8 +200,9 @@
       note.textContent = "This browser can't read aloud. A parent can read the story below. 💛";
       return;
     }
+    if (note.classList.contains("warn")) return;
     if (!voiceFor("te")) {
-      note.textContent = "No Telugu voice was found on this device, so Telugu may sound odd or be silent. Android phones and Chrome usually have one; on Windows add Telugu under Settings → Time & language → Speech. Or a parent can read it aloud. 💛";
+      note.textContent = "ℹ️ " + noTeluguHelp();
     } else {
       note.textContent = "";
     }
@@ -457,6 +506,7 @@
   function sayOnce(text, lang) {
     if (!synth) return;
     stopSpeech();
+    if (lang === "te" && !voiceFor("te")) { alert("🔇 " + noTeluguHelp()); return; }
     const u = new SpeechSynthesisUtterance(speakable(text));
     u.lang = lang === "te" ? "te-IN" : "en-US";
     const v = voiceFor(lang);
