@@ -256,5 +256,131 @@ window.STORIES = [
       }
     },
     next: "Next: Why did Vishwamitra come? Rama and Lakshmana go to the forest, learn the mantras Bala and Atibala, and protect the rishis' yagna!"
+  },
+
+  {
+    id: 3,
+    book: "వాల్మీకి రామాయణం · బాలకాండ",
+    title: "విశ్వామిత్రుడితో అడవికి",
+    titleEn: "Into the Forest with Vishwamitra",
+    sargas: "Sargas 18–30",
+    emoji: "🏹",
+    listen: {
+      te: [
+        "అనగనగా… అయోధ్య రాజభవనం గుమ్మం దగ్గర… తేజస్సుతో వెలిగిపోతున్న ఒక ముని నిలబడి ఉన్నారు… ఆయనే… విశ్వామిత్ర మహర్షి!",
+        "దశరథుడు సంతోషంగా పరుగెత్తుకుంటూ ఎదురెళ్ళారు… [దశరథుడు ఆనందంగా] \"స్వామీ! మీరు రావడం మా అదృష్టం! మీకు ఏం కావాలన్నా ఇస్తాను… మాట ఇస్తున్నాను!\"",
+        "[విశ్వామిత్రుడు గంభీరంగా] \"రాజా… నేను ఒక యజ్ఞం చేస్తున్నాను. మారీచుడు, సుబాహుడు అనే ఇద్దరు రాక్షసులు వచ్చి దాన్ని పాడు చేస్తున్నారు. యజ్ఞాన్ని కాపాడడానికి… నీ పెద్ద కొడుకు రాముణ్ణి నాతో పంపు. పది రోజులు చాలు.\"",
+        "దశరథుడి గుండె దడ దడ లాడింది… [దశరథుడు వణుకుతూ] \"స్వామీ… నా రాముడికి ఇంకా పదహారేళ్ళు కూడా నిండలేదు… నా సైన్యం మొత్తం పంపుతాను… కావాలంటే నేనే వస్తాను… కానీ రాముణ్ణి వదిలి ఉండలేను…\"",
+        "విశ్వామిత్రుడికి కోపం వచ్చింది… [విశ్వామిత్రుడు కోపంగా] \"మాట ఇచ్చి… వెనక్కి తీసుకుంటావా రాజా?\" ఆ కోపానికి భూమి కూడా వణికింది… గడ గడ…",
+        "అప్పుడు కులగురువు వసిష్ఠుడు మెల్లగా చెప్పారు… [వసిష్ఠుడు ప్రశాంతంగా] \"రాజా… ఇచ్చిన మాట తప్పకూడదు. విశ్వామిత్రుడి దగ్గర రాముడు చాలా క్షేమంగా ఉంటాడు. ఆయనకు ఎన్నో దివ్య అస్త్రాలు తెలుసు… రాముడు ఎంతో నేర్చుకుంటాడు.\"",
+        "దశరథుడు ఒప్పుకున్నారు… రాముడిని, లక్ష్మణుడిని దగ్గరికి తీసుకుని దీవించారు… అన్నదమ్ములిద్దరూ విల్లు, బాణాలు పట్టుకొని… విశ్వామిత్రుడి వెనక నడిచారు… చల్లని గాలి వీచింది… ఆకాశం నుంచి పూల వర్షం… దేవ దుందుభులు ఢమ ఢమ…",
+        "సరయూ నది ఒడ్డుకు చేరాక… [విశ్వామిత్రుడు ప్రేమగా] \"రామా… నీళ్ళతో ఆచమనం చేసి కూర్చో. నీకు రెండు మంత్రాలు నేర్పిస్తాను… బల… అతిబల… వీటితో నీకు ఆకలి ఉండదు… దాహం ఉండదు… అలసట ఉండదు!\"",
+        "రాముడు శ్రద్ధగా నేర్చుకున్నాడు… ఆ రాత్రి… ముగ్గురూ నది ఒడ్డున గడ్డి పడకల మీద హాయిగా నిద్రపోయారు… నక్షత్రాలు మిణుకు మిణుకు…",
+        "తెల్లవారుతోంది… పక్షులు కిల కిల… అప్పుడు విశ్వామిత్రుడు మెల్లగా రాముణ్ణి లేపారు… [విశ్వామిత్రుడు మృదువుగా] \"కౌసల్యా సుప్రజా రామ… పూర్వా సంధ్యా ప్రవర్తతే…\" అంటే… \"కౌసల్య ముద్దుల కొడుకా రామా… తెల్లవారుతోంది… లే నాయనా!\"",
+        "తెలుసా?… ఈ శ్లోకమే ఈ రోజు కూడా ప్రతి ఉదయం తిరుమలలో వినిపించే సుప్రభాతానికి మొదటి వరుస!",
+        "ముగ్గురూ నడుస్తూ… గంగా నది, సరయూ నది కలిసే చోటుకి వచ్చారు… నీళ్ళు ఢీకొనే శబ్దం… గల గల… ఘోష ఘోష… పడవలో గంగను దాటారు… తెడ్డు చప్పుడు… చుప్ చుప్…",
+        "అవతల ఒక దట్టమైన చీకటి అడవి… కీచు కీచు కీచురాళ్ళు… [విశ్వామిత్రుడు] \"రామా… ఒకప్పుడు ఇది పచ్చని, అందమైన ప్రదేశం. ఇప్పుడు తాటకి అనే యక్షిణి… వెయ్యి ఏనుగుల బలంతో… ఇక్కడ అందరినీ భయపెడుతోంది. ఈ అడవిని మళ్ళీ సురక్షితంగా చేయాలి.\"",
+        "[రాముడు వినయంగా] \"గురువుగారూ… మీ మాట వినమని మా నాన్నగారు చెప్పారు. మీరు చెప్పినట్టే చేస్తాను.\"",
+        "రాముడు విల్లు నారిని లాగి వదిలాడు… టంగ్!!! ఆ శబ్దం అడవి అంతా మారుమోగింది… తాటకి గర్జిస్తూ వచ్చింది… దుమ్ము తుఫాను… వూష్ వూష్… కానీ రాముడు అస్సలు భయపడలేదు… ధైర్యంగా నిలబడి… తన బాణాలతో ఆమెను ఆపేశాడు…",
+        "అంతే… అడవిలో మళ్ళీ ప్రశాంతత… సూర్యుడి వెలుగు… పక్షులు మళ్ళీ పాడాయి… ఆ ప్రదేశం మళ్ళీ అందంగా మారింది…",
+        "విశ్వామిత్రుడు చాలా సంతోషించారు… రాముడికి ఎన్నో దివ్య అస్త్రాలు ఇచ్చారు… అవి మెరిసే వెలుగుల్లా వచ్చి… [అస్త్రాలు గౌరవంగా] \"రామా… మేము నీ సేవకులం! ఎప్పుడు పిలిచినా వస్తాం!\" అన్నాయి…",
+        "తర్వాత వాళ్ళు సిద్ధాశ్రమం చేరారు… విశ్వామిత్రుడు చెప్పారు… \"ఒకప్పుడు విష్ణువు వామనుడిగా ఇక్కడే తపస్సు చేశారు!\" అక్కడ యజ్ఞం మొదలైంది… ఓం… స్వాహా…",
+        "రాముడు, లక్ష్మణుడు… ఆరు పగళ్ళు, ఆరు రాత్రులు… కనురెప్ప వేయకుండా… విల్లు పట్టుకొని… యజ్ఞానికి కాపలా కాశారు…",
+        "ఆరో రోజు… ఆకాశం ఒక్కసారిగా చీకటి అయింది… మారీచుడు, సుబాహుడు వచ్చారు! రాముడు మానవాస్త్రం వేశాడు… వూష్!!! మారీచుడు గాలిలో ఆకులా ఎగిరిపోయి… ఎంతో దూరంలో… సముద్రంలో పడ్డాడు! తర్వాత రాముడు సుబాహుడిని కూడా ఓడించాడు…",
+        "యజ్ఞం చక్కగా పూర్తయింది! మునులందరూ చప్పట్లు కొట్టి దీవించారు… [విశ్వామిత్రుడు గర్వంగా] \"రామా… నువ్వు నీ పని పూర్తి చేశావు! ఈ ఆశ్రమం పేరు సిద్ధాశ్రమం… ఈ రోజు నిజంగానే సిద్ధి పొందింది!\"",
+        "మారీచుడు ఏమయ్యాడు?… అతను మళ్ళీ తర్వాత కథలో కనిపిస్తాడు… గుర్తుంచుకోండి!",
+        "ఈ రోజు కథ ఇంతే… గురువు మాట విన్న రాముడు… ధైర్యంగా అడవిని, యజ్ఞాన్ని కాపాడాడు!",
+        "రేపు ఏమి జరిగిందో వినుదాం!"
+      ],
+      en: [
+        "The great sage Vishwamitra arrived at Ayodhya. King Dasharatha welcomed him joyfully and promised to give him anything he asked. Vishwamitra said, \"Two rakshasas, Maricha and Subahu, keep spoiling my yagna. Send Rama with me to protect it. Ten days are enough.\"",
+        "Dasharatha's heart trembled. \"Rama is not even sixteen! Take my army, take me, but not Rama.\" Vishwamitra grew angry that the king was taking back his word, and the earth itself shook. Then sage Vasishtha gently reminded the king that a promise must be kept, and that Rama would be safe and would learn a great deal from Vishwamitra.",
+        "So Rama and Lakshmana set off with the sage, and flowers rained from the sky. On the bank of the Sarayu, Vishwamitra taught Rama two mantras, Bala and Atibala, which keep away hunger, thirst and tiredness. At dawn he woke Rama with the words \"Kausalya supraja Rama…\", the same line that begins the Suprabhatam sung at Tirumala every morning.",
+        "They crossed the Ganga and reached a dark forest troubled by Tataka, a yakshini with the strength of a thousand elephants. Rama said, \"My father asked me to obey you, Guru.\" He twanged his bowstring, stood bravely, and stopped her with his arrows. The forest became peaceful and beautiful again.",
+        "Pleased, Vishwamitra gave Rama many divine weapons, which appeared like shining lights and promised to come whenever he called. At Siddhashrama, where Vishnu as Vamana once lived, Rama and Lakshmana guarded the yagna for six days and nights without sleeping.",
+        "On the sixth day Maricha and Subahu came. Rama's Manava astra blew Maricha far away into the ocean like a leaf in the wind, and Rama defeated Subahu. The yagna was completed and the sages blessed the brothers. Remember Maricha: he comes back later in the story!"
+      ]
+    },
+    little: {
+      lines: [
+        "ఒక ముని తాత వచ్చారు… పేరు విశ్వామిత్రుడు.",
+        "\"రాముడిని నాతో పంపండి!\"",
+        "రాముడు, లక్ష్మణుడు… నడక నడక నడక… 🚶🚶",
+        "తెల్లవారింది… \"రామా, లే!\" ☀️",
+        "విల్లు… టంగ్! రాముడు చాలా ధైర్యవంతుడు! 🏹",
+        "మునుల పూజ పూర్తయింది… అందరూ హ్యాపీ! 😊"
+      ],
+      chant: "కౌసల్యా సుప్రజా రామా!",
+      chantHint: "Say it every morning to wake each other up, just like Vishwamitra woke Rama! ☀️",
+      lesson: "గురువుగారి మాట వినాలి. ధైర్యంగా ఉండాలి.",
+      lessonEn: "Listen to your teacher, and be brave."
+    },
+    big: {
+      summary: "విశ్వామిత్ర మహర్షి అయోధ్యకు వచ్చి, తన యజ్ఞాన్ని మారీచ సుబాహులనే రాక్షసుల నుంచి కాపాడడానికి రాముణ్ణి పంపమని అడిగారు. దశరథుడు మొదట భయపడ్డారు, కానీ వసిష్ఠుడి సలహాతో ఇచ్చిన మాట నిలబెట్టుకున్నారు. దారిలో విశ్వామిత్రుడు రాముడికి బల, అతిబల మంత్రాలు నేర్పించారు. రాముడు తాటకిని ఆపి, ఆ అడవిని మళ్ళీ సురక్షితంగా చేశాడు. విశ్వామిత్రుడు రాముడికి దివ్య అస్త్రాలు ఇచ్చారు. సిద్ధాశ్రమంలో రామలక్ష్మణులు ఆరు రోజులు కాపలా కాశారు. రాముడు మారీచుడిని సముద్రంలోకి విసిరేసి, సుబాహుడిని ఓడించి యజ్ఞాన్ని పూర్తి చేయించాడు.",
+      summaryEn: "Vishwamitra asked for Rama's help to protect his yagna. Dasharatha kept his promise on Vasishtha's advice. Rama learned the Bala and Atibala mantras, made Tataka's forest safe, received divine weapons, and guarded the yagna until it was completed.",
+      characters: [
+        ["విశ్వామిత్రుడు", "ఒకప్పుడు రాజు, తర్వాత గొప్ప తపస్సుతో మహర్షి అయ్యారు. ఆయనకు కోపం ఎక్కువ, కానీ రాముడి మీద చాలా ప్రేమ.", "A king who became a great sage: strict but loving 🧙"],
+        ["దశరథుడు", "రాముణ్ణి పంపడానికి భయపడ్డ ప్రేమగల నాన్న.", "A worried, loving dad 💛"],
+        ["వసిష్ఠుడు", "ఇచ్చిన మాట నిలబెట్టుకోమని రాజుకు గుర్తు చేసిన గురువు.", "The calm voice of wisdom"],
+        ["రాముడు", "గురువు మాట విన్నాడు, ధైర్యంగా నిలబడ్డాడు.", "Brave and obedient 🏹"],
+        ["లక్ష్మణుడు", "అన్న పక్కనే ఆరు రాత్రులు నిద్రపోకుండా కాపలా.", "The never-sleeping guard 👀"],
+        ["తాటకి", "వెయ్యి ఏనుగుల బలం ఉన్న యక్షిణి.", "Strong as 1,000 elephants 🐘"],
+        ["మారీచుడు, సుబాహుడు", "తాటకి కొడుకులు, యజ్ఞాలను పాడు చేసే రాక్షసులు. మారీచుడు తర్వాత మళ్ళీ వస్తాడు!", "Remember Maricha… 🦌"]
+      ],
+      verse: {
+        source: "వాల్మీకి రామాయణం 1.23.2: విశ్వామిత్రుడు తెల్లవారుజామున రాముణ్ణి లేపడం",
+        text: "కౌసల్యా సుప్రజా రామ పూర్వా సంధ్యా ప్రవర్తతే ।\nఉత్తిష్ఠ నరశార్దూల కర్తవ్యం దైవమాహ్నికమ్ ॥",
+        meaning: "కౌసల్యకు మంచి కొడుకుగా పుట్టిన రామా! తూర్పున తెల్లవారుతోంది. మనుషుల్లో పులి లాంటి ధైర్యవంతుడా, లే! ఉదయం చేయాల్సిన దైవ కార్యాలు చేయాలి.",
+        meaningEn: "O Rama, dear son of Kausalya, dawn is breaking in the east. Rise, tiger among men! It is time for the morning prayers.",
+        note: "ఈ శ్లోకమే వేంకటేశ్వర సుప్రభాతానికి మొదటి వరుస! This verse is the very first line of the Venkatesa Suprabhatam."
+      },
+      lesson: {
+        title: "గురువు మాట, ధైర్యం (Listening and courage)",
+        te: "రాముడు భయపడలేదు, కానీ గర్వపడలేదు కూడా. \"గురువుగారు చెప్పినట్టే చేస్తాను\" అన్నాడు. దశరథుడు కష్టమైనా ఇచ్చిన మాట నిలబెట్టుకున్నారు.",
+        en: "Being brave also means listening carefully to people who know more, and keeping your promises even when it's hard.",
+        today: "🏫 స్కూల్లో teacher చెప్పింది శ్రద్ధగా విని, మొదటిసారే చేసి చూడండి. 🏠 ఇంట్లో ఏదైనా చేస్తానని మాట ఇస్తే (\"toys సర్దుతాను\"), అది తప్పకుండా చేయండి!"
+      }
+    },
+    india: {
+      places: [
+        ["బక్సర్ (Buxar)", "Bihar", "గంగా ఒడ్డున ఉన్న ఈ ఊరే విశ్వామిత్రుడి సిద్ధాశ్రమం అని, తాటకి వనం ఇక్కడే అని సంప్రదాయ నమ్మకం. రామరేఖా ఘాట్ చూడవచ్చు. (Tradition; the text doesn't name a modern town.)"],
+        ["గంగా–సరయూ సంగమం", "UP–Bihar border", "రెండు నదులు కలిసే చోటు. రామలక్ష్మణులు పడవలో గంగను దాటింది ఇక్కడి దగ్గరే అని కథ."],
+        ["తిరుమల (Tirumala)", "Andhra Pradesh", "ప్రతి రోజూ తెల్లవారుజామున శ్రీ వేంకటేశ్వర స్వామికి సుప్రభాత సేవ. మొదటి వరుస: \"కౌసల్యా సుప్రజా రామ\"!"],
+        ["బాసర (Basara)", "Telangana", "గోదావరి ఒడ్డున జ్ఞాన సరస్వతి ఆలయం. పిల్లలకు అక్షరాభ్యాసం చేయించడానికి ఎన్నో కుటుంబాలు వస్తాయి."]
+      ],
+      festivals: [
+        "<b>సుప్రభాతం</b>: చాలా తెలుగు ఇళ్ళలో, గుడుల్లో తెల్లవారుజామున ఎం.ఎస్. సుబ్బులక్ష్మి గారు పాడిన వేంకటేశ్వర సుప్రభాతం వినిపిస్తుంది.",
+        "<b>అక్షరాభ్యాసం</b>: విశ్వామిత్రుడు రాముడికి నేర్పినట్టే, పిల్లల చదువు మొదలు పెట్టే పండుగ. విజయదశమి, వసంత పంచమి రోజుల్లో ఎక్కువ.",
+        "<b>గురు పూర్ణిమ</b>: గురువులను గౌరవించే రోజు."
+      ],
+      culture: [
+        "<b>గాయత్రీ మంత్రం</b>: ఋగ్వేదంలో ఈ మంత్రాన్ని దర్శించిన ఋషి విశ్వామిత్రుడే!",
+        "<b>ఉపనయనం, సంధ్యావందనం</b>: రాముడు తెల్లవారుజామున చేసిన ఉదయ ప్రార్థనలను గుర్తు చేస్తాయి.",
+        "<b>తోలుబొమ్మలాట, బుర్రకథ</b>లలో విశ్వామిత్రుడి కోపం, రాముడి విల్లు \"టంగ్\" శబ్దం పిల్లలకు చాలా ఇష్టమైన ఘట్టాలు."
+      ],
+      versions: [
+        "<b>Venkatesa Suprabhatam</b> was composed many centuries after Valmiki (traditionally credited to Prativadi Bhayankaram Annangaracharya). It borrows Valmiki's verse as its opening line.",
+        "Tulsidas' <b>Ramcharitmanas</b> tells the Tataka episode very briefly, while Valmiki gives a longer account, including why the forest became frightening.",
+        "In Thailand's <b>Ramakien</b> and in Ramlila plays across India, Vishwamitra's visit and the yagna are often shown with big, dramatic scenes."
+      ],
+      original: "Dasharatha's fear and Rama's age, Vishwamitra's anger and the earth shaking, Vasishtha's advice, the Bala and Atibala mantras, the \"Kausalya supraja Rama\" dawn verse, Tataka as a yakshini with the strength of a thousand elephants, the gift of divine weapons, Siddhashrama as Vamana's hermitage, the six-night watch, and Maricha flung into the ocean.",
+      later: "The Suprabhatam built on this verse, and Buxar as the place of Siddhashrama, come from later tradition."
+    },
+    activity: {
+      quiz: [
+        ["Easy", "విశ్వామిత్రుడు దశరథుడిని ఏ కొడుకును పంపమని అడిగారు?", "రాముడు (లక్ష్మణుడు కూడా తోడుగా వెళ్ళాడు)"],
+        ["Medium", "విశ్వామిత్రుడు రాముడికి నేర్పిన రెండు మంత్రాలు ఏవి? వాటితో ఏం జరుగుతుంది?", "బల, అతిబల. ఆకలి, దాహం, అలసట ఉండవు."],
+        ["Harder", "మారీచుడికి ఏమైంది?", "రాముడి మానవాస్త్రం వల్ల ఎంతో దూరంలో సముద్రంలో పడ్డాడు. అతను తర్వాత కథలో మళ్ళీ వస్తాడు!"]
+      ],
+      craft: {
+        title: "Sunrise wake-up card ☀️",
+        text: "Cut a big half-circle sun from yellow paper and glue it at the bottom of a blue sheet, like the sun rising. Add orange rays, plus two birds. The 8-year-old writes \"కౌసల్యా సుప్రజా రామ\" across the sky; the 3-year-old does the colouring and stickers. Stand it by the bed, and tomorrow morning whoever wakes first says the line to wake the others!"
+      },
+      dinner: {
+        te: "రాముడు చిన్న వయసులోనే ధైర్యంగా అడవికి వెళ్ళాడు. నీకు ఎప్పుడు భయం వేసింది? ఆ భయాన్ని ఎలా దాటావు?",
+        en: "Rama went bravely into the forest while he was still young. When have you felt scared, and what helped you be brave?"
+      }
+    },
+    next: "Next: The road to Mithila: the story of Ganga coming down to Earth, Ahalya, and King Janaka's great bow!"
   }
 ];

@@ -9,7 +9,7 @@
     { id: "india", ico: "🗺️", label: "భారతదేశం" },
     { id: "activity", ico: "🎨", label: "ఆటలు" }
   ];
-  const UPCOMING = [{ title: "విశ్వామిత్రుడి రాక", titleEn: "Vishwamitra arrives" }];
+  const UPCOMING = [{ title: "మిథిలకు ప్రయాణం", titleEn: "The road to Mithila" }];
   const STORE_KEY = "ramayana-kathalu";
 
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -186,7 +186,95 @@
       b.addEventListener("click", () => go(+b.dataset.p, "listen")));
   }
 
+  // ---------- storyteller mode (a parent tells the story) ----------
+  let tell = { part: null, idx: 0, lang: "te" };
+
+  function modeSwitch(mode) {
+    return `
+      <div class="mode-switch" role="radiogroup" aria-label="How do you want the story?">
+        <button class="mode-btn" role="radio" data-mode="app" aria-checked="${mode === "app"}">
+          <span class="ico">🔊</span><b>యాప్ చదివి వినిపిస్తుంది</b><small>The app reads it aloud to us</small>
+        </button>
+        <button class="mode-btn" role="radio" data-mode="tell" aria-checked="${mode === "tell"}">
+          <span class="ico">📖</span><b>నేనే కథ చెబుతాను</b><small>I'll tell it to the kids, step by step</small>
+        </button>
+      </div>`;
+  }
+
+  function renderTell(s) {
+    if (tell.part !== s.id) tell = { part: s.id, idx: 0, lang: tell.lang };
+    return `
+      <div class="tell-tips">
+        💡 <b>కథ చెప్పే చిట్కాలు:</b> "…" దగ్గర ఆగండి. 🎭 గుర్తు ఉన్నచోట ఆ పాత్ర గొంతుతో చెప్పండి. ఢమ ఢమ, గల గల లాంటి శబ్దాలు పిల్లలతో కలిసి చెప్పండి!
+        <span class="en-text">Tip: pause at "…", do the voices where you see 🎭, and make the sound words together with the kids.</span>
+      </div>
+      <div class="tell-bar">
+        <div class="seg" role="group" aria-label="Language">
+          <button data-lang="te" aria-pressed="${tell.lang === "te"}">తెలుగు</button>
+          <button data-lang="en" aria-pressed="${tell.lang === "en"}">English</button>
+        </div>
+        <button class="btn ghost" id="tell-full">⛶ పెద్ద తెర</button>
+      </div>
+      <div class="tell-stage" id="tell-stage">
+        <div class="tell-progress"><span id="tell-fill"></span></div>
+        <div class="tell-card" id="tell-card" tabindex="0" aria-live="polite"></div>
+        <div class="tell-nav">
+          <button class="btn ghost" id="tell-prev">◀ వెనక్కి</button>
+          <span id="tell-count"></span>
+          <button class="btn" id="tell-next">ముందుకు ▶</button>
+        </div>
+        <p class="tell-hint en-text">Tap the card or press → / Space for the next part.</p>
+      </div>`;
+  }
+
+  function drawTell() {
+    const s = current();
+    const card = $("#tell-card");
+    if (!card || !s) return;
+    const paras = s.listen[tell.lang];
+    const total = paras.length;
+    tell.idx = Math.max(0, Math.min(tell.idx, total)); // idx === total → finished screen
+    let html;
+    if (tell.idx === total) {
+      html = `<div class="tell-end">🎉<br>కథ అయిపోయింది!<br><span class="en-text">The end of today's story!</span>
+              <br><button class="btn" id="tell-again">↺ మళ్ళీ మొదటి నుంచి</button></div>`;
+      markDone(s.id);
+    } else {
+      const raw = paras[tell.idx];
+      const cues = [];
+      const text = raw.replace(/\[([^\]]*)\]\s*/g, (_, c) => { cues.push(c); return ""; });
+      html = cues.map((c) => `<div class="tell-cue">🎭 ${esc(c)}</div>`).join("") +
+             `<p>${esc(text)}</p>`;
+    }
+    card.innerHTML = html;
+    card.className = "tell-card" + (tell.lang === "en" ? " en" : "");
+    $("#tell-count").textContent = tell.idx < total ? `${tell.idx + 1} / ${total}` : `${total} / ${total}`;
+    $("#tell-fill").style.width = `${Math.round((Math.min(tell.idx + 1, total) / total) * 100)}%`;
+    $("#tell-prev").disabled = tell.idx === 0;
+    $("#tell-next").disabled = tell.idx === total;
+    const again = $("#tell-again");
+    if (again) again.addEventListener("click", (e) => { e.stopPropagation(); tell.idx = 0; drawTell(); });
+  }
+
+  function tellStep(d) {
+    tell.idx += d;
+    drawTell();
+  }
+
+  function onTellKey(e) {
+    if (!$("#tell-card")) return;
+    if (e.target.closest && e.target.closest("input, textarea")) return;
+    if (e.key === "ArrowRight" || e.key === " " || e.key === "PageDown") { e.preventDefault(); tellStep(1); }
+    if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); tellStep(-1); }
+  }
+  document.addEventListener("keydown", onTellKey);
+
   function renderListen(s) {
+    const mode = loadSaved().mode === "tell" ? "tell" : "app";
+    return modeSwitch(mode) + (mode === "tell" ? renderTell(s) : renderReadAloud(s));
+  }
+
+  function renderReadAloud(s) {
     const para = (t, i, last) => {
       const html = esc(t).replace(/\[([^\]]*)\]/g, '<span class="cue">[$1]</span>');
       return `<p data-i="${i}"${last ? ' class="ending"' : ""}>${html}</p>`;
@@ -374,6 +462,30 @@
       b.addEventListener("click", () => go(s.id, b.dataset.t)));
 
     if (t === "listen") {
+      document.querySelectorAll(".mode-btn").forEach((b) =>
+        b.addEventListener("click", () => { save({ mode: b.dataset.mode }); render(); }));
+    }
+    if (t === "listen" && $("#tell-card")) {
+      $("#tell-prev").addEventListener("click", () => tellStep(-1));
+      $("#tell-next").addEventListener("click", () => tellStep(1));
+      $("#tell-card").addEventListener("click", () => tellStep(1));
+      document.querySelectorAll(".seg button").forEach((b) =>
+        b.addEventListener("click", () => {
+          if (tell.lang === b.dataset.lang) return;
+          tell.lang = b.dataset.lang;
+          tell.idx = 0;
+          document.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+          drawTell();
+        }));
+      $("#tell-full").addEventListener("click", () => {
+        const st = $("#tell-stage");
+        if (document.fullscreenElement) document.exitFullscreen();
+        else if (st.requestFullscreen) st.requestFullscreen().catch(() => st.classList.toggle("big"));
+        else st.classList.toggle("big");
+      });
+      drawTell();
+    }
+    if (t === "listen" && $("#btn-te")) {
       $("#btn-te").addEventListener("click", () => startSpeech("te"));
       $("#btn-en").addEventListener("click", () => startSpeech("en"));
       $("#btn-pause").addEventListener("click", togglePause);

@@ -5,7 +5,9 @@ Valmiki Ramayana told in simple Telugu (with English) for children ages 3–8 an
 **Live site:** https://gellanagakrishna.github.io/ramayana-kathalu/
 
 ## What's in each part
-- 🎧 **వినండి / Listen**: the story narration, with read-aloud in Telugu or English (browser text-to-speech) and paragraph highlighting
+- 🎧 **వినండి / Listen**: choose how to hear the story:
+  - 🔊 **The app reads it aloud**: Telugu or English text-to-speech, with the current paragraph highlighted
+  - 📖 **I'll tell it**: storyteller mode for a parent, with big text one paragraph at a time, 🎭 voice tips, Next/Back (tap, → or Space), and a full-screen option
 - 👧 **3 ఏళ్ళు**: a short version, a chant to say together, and one simple lesson
 - 📖 **8 ఏళ్ళు**: summary, characters, one verse from the original text with its meaning, and a lesson
 - 🗺️ **భారతదేశం**: real places, festivals, Telugu culture, and other versions of the story, marked as original text or later/folk tradition
@@ -14,6 +16,7 @@ Valmiki Ramayana told in simple Telugu (with English) for children ages 3–8 an
 ## Parts so far
 1. రామాయణం ఎలా పుట్టింది? · How the Ramayana Began (Bala Kanda, sargas 1–4)
 2. నలుగురు రాకుమారుల జననం · Birth of the Four Princes (Bala Kanda, sargas 5–18)
+3. విశ్వామిత్రుడితో అడవికి · Into the Forest with Vishwamitra (Bala Kanda, sargas 18–30)
 
 ## Adding a new part
 All story content lives in [`js/stories.js`](js/stories.js). Copy one part object, change its `id` and content, and push. Then remove the matching entry from `UPCOMING` in `js/app.js`.
