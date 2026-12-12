@@ -3,7 +3,7 @@
 Our Itihasas and Puranas told in simple Telugu (with English) for children ages 3–8 and their families. Open the site and pick a book:
 
 - 🏹 **రామాయణం · Ramayana**: all 30 parts (Valmiki)
-- 🐚 **మహాభారతం · Mahabharata**: 32 parts planned (Vyasa, with notes from the Telugu Kavitraya), being added part by part
+- 🐚 **మహాభారతం · Mahabharata**: all 32 parts (Vyasa, with notes from the Telugu Kavitraya)
 - Coming soon: 🦚 శ్రీ భాగవతం, 🔱 శివ పురాణ కథలు, 🐘 వినాయకుడి కథలు, 🦁 పంచతంత్రం
 
 **Live site:** https://gellanagakrishna.github.io/ramayana-kathalu/
@@ -50,6 +50,40 @@ Our Itihasas and Puranas told in simple Telugu (with English) for children ages 
 30. లవకుశులు రామాయణం పాడడం · Lava and Kusha Sing the Ramayana (ఉత్తరకాండ, Selected episodes)
 
 All 30 parts are written. The writing rules and tooling are in [ROADMAP.md](ROADMAP.md).
+
+## Mahabharata: all 32 parts (complete!)
+1. How the Mahabharata Was Written (Adi Parva, opening)
+2. Ganga, Shantanu and Bhishma's Vow (Adi Parva)
+3. Three Princes: Dhritarashtra, Pandu and Vidura (Adi Parva)
+4. Kunti's Boon: The Pandavas and Kauravas Are Born (Adi Parva)
+5. Growing Up in Hastinapura: Bhima and Duryodhana (Adi Parva)
+6. Drona's School: The Bird's Eye and Ekalavya (Adi Parva)
+7. The Great Tournament and Karna (Adi Parva)
+8. The House of Lac (Adi Parva)
+9. Bhima, Hidimba and Bakasura (Adi Parva)
+10. Draupadi's Swayamvara (Adi Parva)
+11. Building Indraprastha (Adi Parva)
+12. The Rajasuya and the Hall of Illusions (Sabha Parva)
+13. The Game of Dice and Krishna's Help (Sabha Parva)
+14. Forest Life: The Akshaya Patra (Vana Parva)
+15. Arjuna and the Hunter (Kirata) (Vana Parva)
+16. Bhima Meets Hanuman (Vana Parva)
+17. Savitri and Satyavan (Vana Parva)
+18. The Yaksha's Questions (Vana Parva)
+19. The Hidden Year in Virata's Kingdom (Virata Parva)
+20. Prince Uttara and Brihannala (Virata Parva)
+21. Krishna or His Army? (Udyoga Parva)
+22. Krishna's Peace Mission (Udyoga Parva)
+23. The Bhagavad Gita (Bhishma Parva)
+24. Bhishma on the Bed of Arrows (Bhishma Parva)
+25. Brave Abhimanyu (Drona Parva)
+26. Drona and the Half-Truth (Drona Parva)
+27. Karna, the Generous Warrior (Udyoga & Karna Parvas)
+28. Duryodhana and the Mace (Shalya Parva)
+29. After the War: Gandhari and Krishna (Sauptika & Stri Parvas)
+30. Bhishma's Teachings and the Coronation (Shanti & Anushasana Parvas)
+31. The Golden Mongoose (Ashvamedhika Parva)
+32. The Last Journey: Yudhishthira and the Dog (Ashramavasika to Svargarohana Parvas)
 
 ## Adding a new part
 The books are listed in [`js/books.js`](js/books.js). Ramayana parts 1–5 are in [`js/stories.js`](js/stories.js), later ones in `js/parts/NN.js`; Mahabharata parts live in `js/mahabharata/NN.js` (with `bookId: "mahabharata"`), planned in [`js/roadmap-mahabharata.js`](js/roadmap-mahabharata.js). See [ROADMAP.md](ROADMAP.md) for the steps (`node tools/add-part.mjs` validates the parts and wires them in).
