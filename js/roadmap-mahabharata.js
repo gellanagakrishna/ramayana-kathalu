@@ -1,0 +1,37 @@
+// Mahabharata plan: 32 child-friendly parts following Vyasa's 18 parvas.
+// "kanda" holds the parva (shown as the section label); "sargas" holds the chapters covered.
+window.ROADMAP = window.ROADMAP || [];
+[
+  { id: 1, kanda: "ఆదిపర్వం", titleEn: "How the Mahabharata Was Written", sargas: "Adi Parva, opening" },
+  { id: 2, kanda: "ఆదిపర్వం", titleEn: "Ganga, Shantanu and Bhishma's Vow", sargas: "Adi Parva" },
+  { id: 3, kanda: "ఆదిపర్వం", titleEn: "Three Princes: Dhritarashtra, Pandu and Vidura", sargas: "Adi Parva" },
+  { id: 4, kanda: "ఆదిపర్వం", titleEn: "Kunti's Boon: The Pandavas and Kauravas Are Born", sargas: "Adi Parva" },
+  { id: 5, kanda: "ఆదిపర్వం", titleEn: "Growing Up in Hastinapura: Bhima and Duryodhana", sargas: "Adi Parva" },
+  { id: 6, kanda: "ఆదిపర్వం", titleEn: "Drona's School: The Bird's Eye and Ekalavya", sargas: "Adi Parva" },
+  { id: 7, kanda: "ఆదిపర్వం", titleEn: "The Great Tournament and Karna", sargas: "Adi Parva" },
+  { id: 8, kanda: "ఆదిపర్వం", titleEn: "The House of Lac", sargas: "Adi Parva" },
+  { id: 9, kanda: "ఆదిపర్వం", titleEn: "Bhima, Hidimba and Bakasura", sargas: "Adi Parva" },
+  { id: 10, kanda: "ఆదిపర్వం", titleEn: "Draupadi's Swayamvara", sargas: "Adi Parva" },
+  { id: 11, kanda: "ఆదిపర్వం", titleEn: "Building Indraprastha", sargas: "Adi Parva" },
+  { id: 12, kanda: "సభాపర్వం", titleEn: "The Rajasuya and the Hall of Illusions", sargas: "Sabha Parva" },
+  { id: 13, kanda: "సభాపర్వం", titleEn: "The Game of Dice and Krishna's Help", sargas: "Sabha Parva" },
+  { id: 14, kanda: "అరణ్యపర్వం", titleEn: "Forest Life: The Akshaya Patra", sargas: "Vana Parva" },
+  { id: 15, kanda: "అరణ్యపర్వం", titleEn: "Arjuna and the Hunter (Kirata)", sargas: "Vana Parva" },
+  { id: 16, kanda: "అరణ్యపర్వం", titleEn: "Bhima Meets Hanuman", sargas: "Vana Parva" },
+  { id: 17, kanda: "అరణ్యపర్వం", titleEn: "Savitri and Satyavan", sargas: "Vana Parva" },
+  { id: 18, kanda: "అరణ్యపర్వం", titleEn: "The Yaksha's Questions", sargas: "Vana Parva" },
+  { id: 19, kanda: "విరాటపర్వం", titleEn: "The Hidden Year in Virata's Kingdom", sargas: "Virata Parva" },
+  { id: 20, kanda: "విరాటపర్వం", titleEn: "Prince Uttara and Brihannala", sargas: "Virata Parva" },
+  { id: 21, kanda: "ఉద్యోగపర్వం", titleEn: "Krishna or His Army?", sargas: "Udyoga Parva" },
+  { id: 22, kanda: "ఉద్యోగపర్వం", titleEn: "Krishna's Peace Mission", sargas: "Udyoga Parva" },
+  { id: 23, kanda: "భీష్మపర్వం", titleEn: "The Bhagavad Gita", sargas: "Bhishma Parva" },
+  { id: 24, kanda: "భీష్మపర్వం", titleEn: "Bhishma on the Bed of Arrows", sargas: "Bhishma Parva" },
+  { id: 25, kanda: "ద్రోణపర్వం", titleEn: "Brave Abhimanyu", sargas: "Drona Parva" },
+  { id: 26, kanda: "ద్రోణపర్వం", titleEn: "Drona and the Half-Truth", sargas: "Drona Parva" },
+  { id: 27, kanda: "కర్ణపర్వం", titleEn: "Karna, the Generous Warrior", sargas: "Udyoga & Karna Parvas" },
+  { id: 28, kanda: "శల్య-గదాపర్వం", titleEn: "Duryodhana and the Mace", sargas: "Shalya Parva" },
+  { id: 29, kanda: "స్త్రీపర్వం", titleEn: "After the War: Gandhari and Krishna", sargas: "Sauptika & Stri Parvas" },
+  { id: 30, kanda: "శాంతిపర్వం", titleEn: "Bhishma's Teachings and the Coronation", sargas: "Shanti & Anushasana Parvas" },
+  { id: 31, kanda: "అశ్వమేధపర్వం", titleEn: "The Golden Mongoose", sargas: "Ashvamedhika Parva" },
+  { id: 32, kanda: "స్వర్గారోహణపర్వం", titleEn: "The Last Journey: Yudhishthira and the Dog", sargas: "Ashramavasika to Svargarohana Parvas" }
+].forEach((r) => window.ROADMAP.push(Object.assign({ bookId: "mahabharata" }, r)));

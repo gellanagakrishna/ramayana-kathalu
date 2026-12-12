@@ -1,6 +1,10 @@
-# రామాయణ కథలు · Ramayana Stories for Kids
+# పిల్లల కథల పెట్టె · Telugu Stories for Kids
 
-Valmiki Ramayana told in simple Telugu (with English) for children ages 3–8 and their families.
+Our Itihasas and Puranas told in simple Telugu (with English) for children ages 3–8 and their families. Open the site and pick a book:
+
+- 🏹 **రామాయణం · Ramayana**: all 30 parts (Valmiki)
+- 🐚 **మహాభారతం · Mahabharata**: 32 parts planned (Vyasa, with notes from the Telugu Kavitraya), being added part by part
+- Coming soon: 🦚 శ్రీ భాగవతం, 🔱 శివ పురాణ కథలు, 🐘 వినాయకుడి కథలు, 🦁 పంచతంత్రం
 
 **Live site:** https://gellanagakrishna.github.io/ramayana-kathalu/
 
@@ -13,7 +17,7 @@ Valmiki Ramayana told in simple Telugu (with English) for children ages 3–8 an
 - 🗺️ **భారతదేశం**: real places, festivals, Telugu culture, and other versions of the story, marked as original text or later/folk tradition
 - 🎨 **ఆటలు**: quiz with tap-to-reveal answers, a craft, and a dinner-table question
 
-## All 30 parts (complete!)
+## Ramayana: all 30 parts (complete!)
 1. రామాయణం ఎలా పుట్టింది? · How the Ramayana Began (బాలకాండ, Sargas 1–4)
 2. నలుగురు రాకుమారుల జననం · Birth of the Four Princes (బాలకాండ, Sargas 5–18)
 3. విశ్వామిత్రుడితో అడవికి · Into the Forest with Vishwamitra (బాలకాండ, Sargas 18–30)
@@ -48,7 +52,7 @@ Valmiki Ramayana told in simple Telugu (with English) for children ages 3–8 an
 All 30 parts are written. The writing rules and tooling are in [ROADMAP.md](ROADMAP.md).
 
 ## Adding a new part
-Parts 1–5 are in [`js/stories.js`](js/stories.js); later parts each live in `js/parts/NN.js`. See [ROADMAP.md](ROADMAP.md) for the steps (`node tools/add-part.mjs` validates the parts and wires them in).
+The books are listed in [`js/books.js`](js/books.js). Ramayana parts 1–5 are in [`js/stories.js`](js/stories.js), later ones in `js/parts/NN.js`; Mahabharata parts live in `js/mahabharata/NN.js` (with `bookId: "mahabharata"`), planned in [`js/roadmap-mahabharata.js`](js/roadmap-mahabharata.js). See [ROADMAP.md](ROADMAP.md) for the steps (`node tools/add-part.mjs` validates the parts and wires them in).
 
 ## Read-aloud tip
 Telugu read-aloud needs a Telugu voice on the device. Android/Chrome usually has one; on Windows add Telugu under *Settings → Time & language → Speech*.

@@ -3,6 +3,11 @@
 The full plan is in [`js/roadmap.js`](js/roadmap.js): 30 parts covering the whole Valmiki Ramayana
 (Bala → Yuddha Kanda, plus one gentle closing part from the Uttara Kanda for Lava and Kusha).
 
+## Books
+- Ramayana: plan in `js/roadmap.js`, parts in `js/stories.js` + `js/parts/NN.js`.
+- Mahabharata: plan in `js/roadmap-mahabharata.js`, parts in `js/mahabharata/NN.js`; each part sets `bookId: "mahabharata"`, `book: "వ్యాస మహాభారతం · <parva>"`, and `sargas` holds the parva/chapters.
+- A new book: add it to `js/books.js`, add a roadmap file and a parts folder, and add the folder to `PART_DIRS` in `tools/add-part.mjs`.
+
 ## To add the next part
 1. Run `node tools/add-part.mjs`. It prints which part to write next.
 2. Create `js/parts/NN.js` (two digits, e.g. `06.js`) containing `window.STORIES.push({ ... });`

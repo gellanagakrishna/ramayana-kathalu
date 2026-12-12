@@ -1,8 +1,20 @@
 (function () {
   "use strict";
 
-  const STORIES = (window.STORIES || []).slice().sort((a, b) => a.id - b.id);
-  const ROADMAP = window.ROADMAP || [];
+  // ---------- library: several books, each with its own parts ----------
+  const BOOKS = window.BOOKS || [{ id: "ramayana", title: "రామాయణం", titleEn: "Ramayana", emoji: "🏹", status: "live" }];
+  const ALL = (window.STORIES || []).map((s) => Object.assign({ bookId: "ramayana" }, s));
+  const ALL_ROAD = (window.ROADMAP || []).map((r) => Object.assign({ bookId: "ramayana" }, r));
+  let BOOK = null, STORIES = [], UPCOMING = [];
+  function useBook(id) {
+    BOOK = BOOKS.find((b) => b.id === id);
+    STORIES = ALL.filter((s) => s.bookId === id).sort((a, b) => a.id - b.id);
+    // Show only the next unwritten part from the roadmap as "coming soon".
+    UPCOMING = ALL_ROAD.filter((r) => r.bookId === id && !STORIES.some((s) => s.id === r.id)).slice(0, 1);
+  }
+  const isLive = (id) => ALL.some((s) => s.bookId === id);
+  // Ramayana progress keeps its old plain ids so saved progress carries over.
+  const doneKey = (bookId, id) => (bookId === "ramayana" ? id : `${bookId}:${id}`);
   const kandaOf = (s) => (s.book || "").split("·").pop().trim();
   const TABS = [
     { id: "listen", ico: "🎧", label: "వినండి" },
@@ -11,8 +23,6 @@
     { id: "india", ico: "🗺️", label: "భారతదేశం" },
     { id: "activity", ico: "🎨", label: "ఆటలు" }
   ];
-  // Show only the next unwritten part from the roadmap as "coming soon".
-  const UPCOMING = ROADMAP.filter((r) => !STORIES.some((s) => s.id === r.id)).slice(0, 1);
   const STORE_KEY = "ramayana-kathalu";
 
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -28,18 +38,29 @@
     return s;
   }
 
-  // ---------- routing: #p=1&t=listen ----------
+  // ---------- routing: #b=ramayana&p=1&t=listen (#b=home for the library) ----------
+  function savedPart(b) {
+    const saved = loadSaved();
+    return (saved.parts && saved.parts[b]) || (b === "ramayana" ? saved.part : null);
+  }
   function readHash() {
     const h = new URLSearchParams(location.hash.slice(1));
-    const saved = loadSaved();
-    let p = parseInt(h.get("p") || saved.part || "1", 10);
-    if (!STORIES.some((s) => s.id === p)) p = STORIES[0].id;
+    // Old links (#p=3&t=…) belong to the Ramayana; an empty hash opens the library.
+    let b = h.get("b") || (h.get("p") ? "ramayana" : "home");
+    if (b !== "home" && !isLive(b)) b = "home";
+    if (b === "home") return { b, p: null, t: null };
+    const list = ALL.filter((s) => s.bookId === b);
+    let p = parseInt(h.get("p") || savedPart(b) || "1", 10);
+    if (!list.some((s) => s.id === p)) p = Math.min(...list.map((s) => s.id));
     let t = h.get("t") || "listen";
     if (!TABS.some((x) => x.id === t)) t = "listen";
-    return { p, t };
+    return { b, p, t };
   }
   function go(p, t) {
-    location.hash = `p=${p}&t=${t}`;
+    location.hash = `b=${BOOK.id}&p=${p}&t=${t}`;
+  }
+  function goBook(b) {
+    location.hash = `b=${b}&p=${savedPart(b) || 1}&t=listen`;
   }
 
   // ---------- speech ----------
@@ -217,7 +238,7 @@
   function markDone(id) {
     const s = loadSaved();
     const done = new Set(s.done || []);
-    done.add(id);
+    done.add(doneKey(BOOK.id, id));
     save({ done: [...done] });
     renderParts();
   }
@@ -226,6 +247,7 @@
     const { p } = readHash();
     const done = new Set(loadSaved().done || []);
     const nav = $("#parts");
+    nav.hidden = false;
     let lastKanda = "";
     const kandaLabel = (k) => {
       if (!k || k === lastKanda) return "";
@@ -236,7 +258,7 @@
       STORIES.map((s) =>
         kandaLabel(kandaOf(s)) +
         `<button class="part-chip" data-p="${s.id}" aria-current="${s.id === p}">
-           భాగం ${s.id} ${done.has(s.id) ? "✅" : s.emoji}
+           భాగం ${s.id} ${done.has(doneKey(BOOK.id, s.id)) ? "✅" : s.emoji}
            <small>${esc(s.titleEn)}</small>
          </button>`).join("") +
       UPCOMING.map((u) =>
@@ -267,7 +289,8 @@
   }
 
   function renderTell(s) {
-    if (tell.part !== s.id) tell = { part: s.id, idx: 0, lang: tell.lang };
+    const tk = `${s.bookId}:${s.id}`;
+    if (tell.part !== tk) tell = { part: tk, idx: 0, lang: tell.lang };
     return `
       <div class="tell-tips">
         💡 <b>కథ చెప్పే చిట్కాలు:</b> "…" దగ్గర ఆగండి. 🎭 గుర్తు ఉన్నచోట ఆ పాత్ర గొంతుతో చెప్పండి. ఢమ ఢమ, గల గల లాంటి శబ్దాలు పిల్లలతో కలిసి చెప్పండి!
@@ -466,14 +489,67 @@
       </div>`;
   }
 
+  // ---------- header/footer follow the chosen book ----------
+  function setChrome() {
+    const home = !BOOK;
+    $("#brand-title").textContent = home ? "పిల్లల కథల పెట్టె" : `${BOOK.title} కథలు`;
+    $("#brand-sub").textContent = home
+      ? "Stories from our Itihasas and Puranas for little listeners · తెలుగు + English"
+      : `${BOOK.titleEn} stories for little listeners · తెలుగు + English`;
+    $("#brand-emoji").textContent = home ? "🪔" : BOOK.emoji;
+    $("#home-btn").hidden = home;
+    $("#foot-note").textContent = home
+      ? "Each book is retold for children from the original text. Verses quoted are from the source; places and folk details are marked as tradition where they are not in the text."
+      : BOOK.footer || "";
+    $("#foot-bless").textContent = home ? "🌸" : BOOK.blessing || "🌸";
+    document.title = home ? "పిల్లల కథల పెట్టె · Telugu stories for kids" : `${BOOK.title} కథలు · ${BOOK.titleEn} Stories for Kids`;
+  }
+
+  function renderHome() {
+    BOOK = null;
+    setChrome();
+    $("#parts").hidden = true;
+    $("#parts").innerHTML = "";
+    const done = new Set(loadSaved().done || []);
+    const card = (bk) => {
+      const live = isLive(bk.id);
+      const parts = ALL.filter((s) => s.bookId === bk.id);
+      const total = ALL_ROAD.filter((r) => r.bookId === bk.id).length || parts.length;
+      const heard = parts.filter((s) => done.has(doneKey(bk.id, s.id))).length;
+      const status = !live
+        ? '<span class="book-status soon">త్వరలో 🔜 Coming soon</span>'
+        : `<span class="book-status">${parts.length < total ? `${parts.length} / ${total} భాగాలు సిద్ధం · ` : `${total} భాగాలు · `}${heard} విన్నాం ✅</span>`;
+      return `
+        <${live ? "button" : "div"} class="book-card${live ? "" : " soon"}" ${live ? `data-book="${bk.id}"` : 'aria-disabled="true"'}>
+          <span class="book-emoji" aria-hidden="true">${bk.emoji}</span>
+          <span class="book-title">${esc(bk.title)}</span>
+          <span class="book-en">${esc(bk.titleEn)}</span>
+          <span class="book-desc">${esc(bk.desc || "")}</span>
+          ${status}
+        </${live ? "button" : "div"}>`;
+    };
+    $("#app").innerHTML = `
+      <div class="home-head">
+        <h2>📚 ఏ కథ వినాలి?</h2>
+        <p class="en-text">Which story shall we hear today? Pick a book.</p>
+      </div>
+      <div class="books">${BOOKS.map(card).join("")}</div>`;
+    document.querySelectorAll(".book-card[data-book]").forEach((b) =>
+      b.addEventListener("click", () => goBook(b.dataset.book)));
+  }
+
   function render() {
     stopSpeech();
-    const { p, t } = readHash();
-    save({ part: p });
+    const { b, p, t } = readHash();
+    if (b === "home") { renderHome(); return; }
+    useBook(b);
+    setChrome();
+    const saved = loadSaved();
+    save({ book: b, parts: Object.assign({}, saved.parts, { [b]: p }) });
     const s = STORIES.find((x) => x.id === p);
     const idx = STORIES.indexOf(s);
     const nextStory = STORIES[idx + 1];
-    const done = (loadSaved().done || []).includes(s.id);
+    const done = (loadSaved().done || []).includes(doneKey(b, s.id));
     renderParts();
 
     const body = { listen: renderListen, little: renderLittle, big: renderBig, india: renderIndia, activity: renderActivity }[t](s);
@@ -576,6 +652,7 @@
     if (md) md.addEventListener("click", () => { markDone(s.id); render(); });
   }
 
+  $("#home-btn").addEventListener("click", () => { location.hash = "b=home"; });
   window.addEventListener("hashchange", () => { render(); window.scrollTo({ top: 0 }); });
   window.addEventListener("beforeunload", () => synth && synth.cancel());
   render();
