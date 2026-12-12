@@ -1,0 +1,35 @@
+// The full plan of parts. The app shows the next unwritten one as "coming soon".
+// Parts 1–5 live in js/stories.js; parts 6+ each live in js/parts/NN.js
+// (and must be listed in index.html). See ROADMAP.md for how to continue.
+window.ROADMAP = [
+  { id: 1,  kanda: "బాలకాండ",     titleEn: "How the Ramayana Began",              sargas: "Bala 1–4" },
+  { id: 2,  kanda: "బాలకాండ",     titleEn: "Birth of the Four Princes",           sargas: "Bala 5–18" },
+  { id: 3,  kanda: "బాలకాండ",     titleEn: "Into the Forest with Vishwamitra",    sargas: "Bala 18–30" },
+  { id: 4,  kanda: "బాలకాండ",     titleEn: "The Road to Mithila: Ganga and Ahalya", sargas: "Bala 31–51" },
+  { id: 5,  kanda: "బాలకాండ",     titleEn: "Shiva's Bow and Sita–Rama's Wedding", sargas: "Bala 51–77" },
+  { id: 6,  kanda: "అయోధ్యాకాండ", titleEn: "The Coronation and Kaikeyi's Two Boons", sargas: "Ayodhya 1–19" },
+  { id: 7,  kanda: "అయోధ్యాకాండ", titleEn: "Into the Forest: Guha and Chitrakuta", sargas: "Ayodhya 20–56" },
+  { id: 8,  kanda: "అయోధ్యాకాండ", titleEn: "Dasharatha's Sorrow and Bharata's Return", sargas: "Ayodhya 57–92" },
+  { id: 9,  kanda: "అయోధ్యాకాండ", titleEn: "Bharata and the Paadukas",           sargas: "Ayodhya 93–119" },
+  { id: 10, kanda: "అరణ్యకాండ",   titleEn: "Dandaka Forest, Agastya and Panchavati", sargas: "Aranya 1–15" },
+  { id: 11, kanda: "అరణ్యకాండ",   titleEn: "Shurpanakha and Khara",               sargas: "Aranya 16–35" },
+  { id: 12, kanda: "అరణ్యకాండ",   titleEn: "The Golden Deer and Brave Jatayu",    sargas: "Aranya 36–56" },
+  { id: 13, kanda: "అరణ్యకాండ",   titleEn: "Searching for Sita: Kabandha and Shabari", sargas: "Aranya 57–75" },
+  { id: 14, kanda: "కిష్కింధకాండ", titleEn: "Hanuman Meets Rama",                 sargas: "Kishkindha 1–11" },
+  { id: 15, kanda: "కిష్కింధకాండ", titleEn: "Vali and Sugriva",                   sargas: "Kishkindha 12–26" },
+  { id: 16, kanda: "కిష్కింధకాండ", titleEn: "The Rainy Season and Rama's Ring",   sargas: "Kishkindha 27–47" },
+  { id: 17, kanda: "కిష్కింధకాండ", titleEn: "Sampati and Hanuman's Hidden Power", sargas: "Kishkindha 48–67" },
+  { id: 18, kanda: "సుందరకాండ",   titleEn: "Hanuman's Great Leap",                sargas: "Sundara 1–13" },
+  { id: 19, kanda: "సుందరకాండ",   titleEn: "Hanuman Finds Sita",                  sargas: "Sundara 14–40" },
+  { id: 20, kanda: "సుందరకాండ",   titleEn: "Hanuman in Ravana's Court",           sargas: "Sundara 41–58" },
+  { id: 21, kanda: "సుందరకాండ",   titleEn: "\"I Have Seen Sita!\"",               sargas: "Sundara 59–68" },
+  { id: 22, kanda: "యుద్ధకాండ",   titleEn: "Vibhishana Comes to Rama",            sargas: "Yuddha 1–20" },
+  { id: 23, kanda: "యుద్ధకాండ",   titleEn: "Building the Bridge to Lanka",        sargas: "Yuddha 21–40" },
+  { id: 24, kanda: "యుద్ధకాండ",   titleEn: "Angada's Message and Indrajit",       sargas: "Yuddha 41–58" },
+  { id: 25, kanda: "యుద్ధకాండ",   titleEn: "Kumbhakarna Wakes Up",                sargas: "Yuddha 59–72" },
+  { id: 26, kanda: "యుద్ధకాండ",   titleEn: "Lakshmana and the Sanjeevani Mountain", sargas: "Yuddha 73–103" },
+  { id: 27, kanda: "యుద్ధకాండ",   titleEn: "Aditya Hrudayam and Rama's Victory",  sargas: "Yuddha 104–111" },
+  { id: 28, kanda: "యుద్ధకాండ",   titleEn: "Sita and Rama Together Again",        sargas: "Yuddha 112–123" },
+  { id: 29, kanda: "యుద్ధకాండ",   titleEn: "Home to Ayodhya: Sri Rama Pattabhishekam", sargas: "Yuddha 124–128" },
+  { id: 30, kanda: "ఉత్తరకాండ",   titleEn: "Lava and Kusha Sing the Ramayana",    sargas: "Uttara (selected)" }
+];

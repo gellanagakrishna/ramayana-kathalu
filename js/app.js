@@ -1,7 +1,9 @@
 (function () {
   "use strict";
 
-  const STORIES = window.STORIES || [];
+  const STORIES = (window.STORIES || []).slice().sort((a, b) => a.id - b.id);
+  const ROADMAP = window.ROADMAP || [];
+  const kandaOf = (s) => (s.book || "").split("·").pop().trim();
   const TABS = [
     { id: "listen", ico: "🎧", label: "వినండి" },
     { id: "little", ico: "👧", label: "3 ఏళ్ళు" },
@@ -9,7 +11,8 @@
     { id: "india", ico: "🗺️", label: "భారతదేశం" },
     { id: "activity", ico: "🎨", label: "ఆటలు" }
   ];
-  const UPCOMING = [{ title: "శివ ధనుస్సు, సీతారామ కల్యాణం", titleEn: "Shiva's bow and the wedding" }];
+  // Show only the next unwritten part from the roadmap as "coming soon".
+  const UPCOMING = ROADMAP.filter((r) => !STORIES.some((s) => s.id === r.id)).slice(0, 1);
   const STORE_KEY = "ramayana-kathalu";
 
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -174,14 +177,22 @@
     const { p } = readHash();
     const done = new Set(loadSaved().done || []);
     const nav = $("#parts");
+    let lastKanda = "";
+    const kandaLabel = (k) => {
+      if (!k || k === lastKanda) return "";
+      lastKanda = k;
+      return `<span class="kanda-label" aria-hidden="true">${esc(k)}</span>`;
+    };
     nav.innerHTML =
       STORIES.map((s) =>
+        kandaLabel(kandaOf(s)) +
         `<button class="part-chip" data-p="${s.id}" aria-current="${s.id === p}">
            భాగం ${s.id} ${done.has(s.id) ? "✅" : s.emoji}
            <small>${esc(s.titleEn)}</small>
          </button>`).join("") +
-      UPCOMING.map((u, i) =>
-        `<span class="part-chip soon" aria-disabled="true">భాగం ${STORIES.length + i + 1} 🔜<small>${esc(u.titleEn)}</small></span>`).join("");
+      UPCOMING.map((u) =>
+        kandaLabel(u.kanda) +
+        `<span class="part-chip soon" aria-disabled="true">భాగం ${u.id} 🔜<small>${esc(u.titleEn)}</small></span>`).join("");
     nav.querySelectorAll("button[data-p]").forEach((b) =>
       b.addEventListener("click", () => go(+b.dataset.p, "listen")));
     const active = nav.querySelector('[aria-current="true"]');

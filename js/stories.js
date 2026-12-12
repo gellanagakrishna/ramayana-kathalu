@@ -517,5 +517,139 @@ window.STORIES = [
       }
     },
     next: "Next: Shiva's great bow, Vishwamitra's own amazing story, and Sita and Rama's wedding!"
+  },
+
+  {
+    id: 5,
+    book: "వాల్మీకి రామాయణం · బాలకాండ",
+    title: "శివ ధనుస్సు, సీతారామ కల్యాణం",
+    titleEn: "Shiva's Bow and Sita–Rama's Wedding",
+    sargas: "Sargas 51–77",
+    emoji: "💐",
+    listen: {
+      te: [
+        "అనగనగా… మిథిల నగరంలో… జనక మహారాజు సభ… అందరూ కూర్చున్నారు… అప్పుడు శతానందుడు రాముడితో అన్నారు… [శతానందుడు ఆనందంగా] \"రామా… నిన్ను ఇక్కడికి తీసుకొచ్చిన విశ్వామిత్రుడు ఎంత గొప్పవారో నీకు తెలుసా? ఆయన కథ విను!\"",
+        "విశ్వామిత్రుడు ఒకప్పుడు ఒక శక్తివంతమైన రాజు… ఒకసారి సైన్యంతో వసిష్ఠ మహర్షి ఆశ్రమానికి వెళ్ళారు. వసిష్ఠుడి దగ్గర శబల అనే కామధేనువు ఉంది… అది ఏది అడిగితే అది ఇస్తుంది! సైన్యం మొత్తానికీ రుచికరమైన విందు ఇచ్చింది… యమ్ యమ్!",
+        "[రాజు విశ్వామిత్రుడు ఆశగా] \"ఈ ఆవును నాకు ఇవ్వండి… బదులుగా లక్ష ఆవులు ఇస్తాను!\" వసిష్ఠుడు \"ఇవ్వను\" అన్నారు. రాజు బలవంతంగా తీసుకెళ్ళాలని చూశాడు… కానీ వసిష్ఠుడి తపశ్శక్తి ముందు… రాజు బలం, అస్త్రాలు… ఏవీ పనిచేయలేదు!",
+        "అప్పుడు విశ్వామిత్రుడు ఒక పెద్ద పాఠం నేర్చుకున్నారు… [విశ్వామిత్రుడు ఆలోచిస్తూ] \"రాజు బలం కన్నా… తపస్సు బలం గొప్పది!\" రాజ్యం వదిలేసి… వేల ఏళ్ళు తపస్సు చేశారు…",
+        "కానీ దారిలో కోపం వచ్చింది… ఆశ వచ్చింది… ఆయన తపస్సు మళ్ళీ మళ్ళీ ఆగిపోయింది… అయినా వదలలేదు! చివరికి కోపాన్ని, ఆశను పూర్తిగా జయించారు… అప్పుడు వసిష్ఠుడే స్వయంగా వచ్చి… \"బ్రహ్మర్షీ!\" అని పిలిచారు! ఇద్దరూ స్నేహితులయ్యారు…",
+        "కథ విని రాముడు విశ్వామిత్రుడికి మళ్ళీ నమస్కారం చేశాడు…",
+        "మర్నాడు ఉదయం… [విశ్వామిత్రుడు] \"జనక మహారాజా… ఈ అబ్బాయిలు మీ దగ్గర ఉన్న ఆ గొప్ప విల్లును చూడాలనుకుంటున్నారు.\"",
+        "[జనకుడు గౌరవంగా] \"మహర్షీ… ఆ విల్లు కథ చెబుతాను. అది శివుడి విల్లు… మా పూర్వీకులకు దేవతలు ఇచ్చారు. ఒకరోజు నేను యజ్ఞం కోసం పొలం దున్నుతుంటే… నాగలి చాలులో నుంచి… భూమిలో నుంచి… ఒక చిన్న పాప వచ్చింది!\"",
+        "\"నాగలి చాలుని 'సీత' అంటారు… అందుకే ఆ పాపకు పేరు… సీత! భూమి ఇచ్చిన నా బంగారు కూతురు…\"",
+        "\"ఈ శివ ధనుస్సును ఎక్కుపెట్టగలిగిన వీరుడికే… నా సీతను ఇచ్చి పెళ్ళి చేస్తాను అని నిర్ణయించాను. ఎంతో మంది రాజులు వచ్చారు… ఎవరూ కనీసం కదపలేకపోయారు!\"",
+        "జనకుడు విల్లు తెమ్మన్నారు… ఎనిమిది చక్రాల పెద్ద ఇనుప పెట్టెలో… ఐదు వేల మంది బలవంతులు… లాగుతూ… లాగుతూ… గడ గడ గడ… తీసుకొచ్చారు!",
+        "రాముడు వినయంగా అడిగాడు… [రాముడు మెల్లగా] \"గురువుగారూ… ఈ విల్లును నేను పట్టుకోవచ్చా? ఎక్కుపెట్టడానికి ప్రయత్నించవచ్చా?\" విశ్వామిత్రుడు \"తప్పకుండా రామా!\" అన్నారు…",
+        "రాముడు పెట్టె తెరిచి… ఆ బరువైన విల్లును… ఆటబొమ్మలా… ఒక్క చేత్తో అలవోకగా ఎత్తాడు! సభ మొత్తం \"ఆ!!!\" అని నోరు తెరిచింది…",
+        "నారి కట్టి… చెవి దాకా లాగాడు… లాగాడు… ఇంకా లాగాడు… అప్పుడు…",
+        "ఫట్!!! ఢాం!!! విల్లు మధ్యలో రెండు ముక్కలైంది! ఆ శబ్దం… పిడుగు పడినట్టు… కొండ బద్దలైనట్టు… భూమి వణికింది!",
+        "ఆ శబ్దానికి సభలో అందరూ స్పృహ తప్పి పడిపోయారు… విశ్వామిత్రుడు, జనకుడు, రాముడు, లక్ష్మణుడు… ఈ నలుగురు తప్ప!",
+        "[జనకుడు ఆనందంతో] \"అద్భుతం! నా మాట నిజమైంది! నా సీతకు తగిన వరుడు… శ్రీరాముడే! వెంటనే అయోధ్యకు దూతలను పంపండి… దశరథ మహారాజుకు ఈ శుభవార్త చెప్పండి!\"",
+        "దూతలు వేగంగా గుర్రాల మీద… టక టక టక… మూడు రాత్రులకు అయోధ్య చేరారు… దశరథుడు విని ఎంతో సంతోషించారు… వసిష్ఠుడు, భరతుడు, శత్రుఘ్నుడు, సైన్యం, బంధువులతో… మిథిలకు బయలుదేరారు!",
+        "మిథిలలో పెద్ద పండుగ… అప్పుడు ఇంకో శుభవార్త! జనకుడి రెండో కూతురు ఊర్మిళ… లక్ష్మణుడికి! జనకుడి తమ్ముడు కుశధ్వజుడి కూతుళ్ళు… మాండవి భరతుడికి… శ్రుతకీర్తి శత్రుఘ్నుడికి!",
+        "పెళ్ళి రోజు… పందిరి… పూల తోరణాలు… సన్నాయి… ఢమ ఢమ డోళ్ళు… అగ్ని ముందు… జనకుడు సీతను తీసుకొచ్చి… రాముడి చేతిలో సీత చేయి పెట్టారు…",
+        "[జనకుడు కళ్ళనిండా నీళ్ళతో] \"ఇదిగో రామా… నా కూతురు సీత… ఇక నుంచి నీతో కలిసి ధర్మంగా నడుస్తుంది. ఈమె చేయి పట్టుకో… నీకు శుభం కలుగుగాక!\"",
+        "నలుగురు జంటలూ అగ్ని చుట్టూ ప్రదక్షిణం చేశారు… ఆకాశం నుంచి పూల వర్షం… దేవ దుందుభులు… అప్సరసలు నాట్యం… మిథిల మొత్తం ఆనందంతో పాడింది…",
+        "పెళ్ళి తర్వాత అందరూ అయోధ్యకు తిరిగి వెళ్తుంటే… దారిలో ఒక్కసారిగా పెద్ద గాలి… దుమ్ము… పరశురాముడు వచ్చారు! భుజాన గొడ్డలి… చేతిలో ఇంకో పెద్ద విల్లు… విష్ణు ధనుస్సు!",
+        "[పరశురాముడు గంభీరంగా] \"రామా… శివ ధనుస్సు విరిచావట! ఈ విష్ణు ధనుస్సు ఎక్కుపెట్టగలవా?\" దశరథుడు భయపడ్డారు… కానీ రాముడు ప్రశాంతంగా… చిరునవ్వుతో… ఆ విల్లు తీసుకుని… సులభంగా ఎక్కుపెట్టాడు!",
+        "పరశురాముడికి అర్థమైంది… \"నువ్వు సాక్షాత్తూ విష్ణువే!\" రాముడికి నమస్కరించి… ప్రశాంతంగా తన మహేంద్ర పర్వతానికి వెళ్ళిపోయారు… అంతా మళ్ళీ ప్రశాంతం…",
+        "అయోధ్యలో… దీపాలు… తోరణాలు… ప్రజలు దారి పొడవునా పూలు చల్లారు… కౌసల్య, సుమిత్ర, కైకేయి… కొత్త కోడళ్ళను ప్రేమగా ఇంట్లోకి ఆహ్వానించారు…",
+        "కొంత కాలానికి భరతుడు, శత్రుఘ్నుడు తాతగారి ఊరు కేకయ దేశానికి వెళ్ళారు… రాముడు, సీత అయోధ్యలో ఎంతో సంతోషంగా ఉన్నారు… ఒకరి మనసులో ఒకరు ఉన్నారు…",
+        "అలా… బాలకాండ కథ పూర్తయింది!… ఇప్పుడు దశరథుడి మనసులో ఒక పెద్ద ఆలోచన మొదలైంది… \"రాముడికి పట్టాభిషేకం చేయాలి!\"…",
+        "ఈ రోజు కథ ఇంతే… వినయంతో విల్లు ఎత్తిన రాముడు… సీతమ్మను పెళ్ళి చేసుకున్నాడు! సీతారాముల కల్యాణం… జై!",
+        "రేపు ఏమి జరిగిందో వినుదాం!"
+      ],
+      en: [
+        "In King Janaka's court, Shatananda told Rama the story of Vishwamitra. Once a mighty king, Vishwamitra tried to take Vasishtha's wish-giving cow, Shabala, by force, but all his armies and weapons failed against Vasishtha's spiritual power. He learned that tapas is stronger than a king's might, gave up his kingdom, and meditated for thousands of years. Anger and desire kept interrupting him, but he never gave up, and at last Vasishtha himself called him \"Brahmarshi\" and they became friends.",
+        "Janaka then told the story of the bow. It was Shiva's bow, given to his ancestors by the gods. One day, while ploughing a field for a yagna, Janaka found a baby girl in the furrow. A furrow is called \"sita\", so she was named Sita. Janaka decided she would marry only the hero who could string Shiva's bow, but no king could even move it.",
+        "Five thousand strong men pulled in the bow on an eight-wheeled iron cart. Rama politely asked Vishwamitra, \"May I try?\" Then he lifted the bow as if it were a toy, strung it, and drew it back to his ear, and it snapped in two with a sound like thunder! Everyone fainted except Vishwamitra, Janaka, Rama and Lakshmana.",
+        "Janaka joyfully sent messengers to Ayodhya, and Dasharatha came with Vasishtha, Bharata, Shatrughna and the whole family. There were four weddings: Rama and Sita, Lakshmana and Urmila, Bharata and Mandavi, and Shatrughna and Shrutakirti. Before the sacred fire, Janaka placed Sita's hand in Rama's and said, \"This is my daughter Sita. She will walk the path of dharma with you. Take her hand; may all good come to you.\" Flowers rained from the sky.",
+        "On the way home, the fierce sage Parashurama appeared, carrying Vishnu's bow, and challenged Rama to string it. Rama calmly strung it with a smile. Parashurama understood that Rama was Vishnu himself, bowed to him, and peacefully went back to his mountain.",
+        "Ayodhya welcomed the new brides with lamps and flowers. Bharata and Shatrughna went to visit their grandfather in Kekaya, while Rama and Sita lived happily, each living in the other's heart. That's the end of the Bala Kanda. But now King Dasharatha had a big idea: to crown Rama as the next king!"
+      ]
+    },
+    little: {
+      lines: [
+        "పెద్ద విల్లు… చాలా బరువు! 🏹",
+        "ఎవరూ ఎత్తలేరు… అయ్యో!",
+        "రాముడు ఎత్తాడు… ఫట్! విరిగింది! 💥",
+        "సీతమ్మ, రాముడు… పెళ్ళి! 💐",
+        "పూల వర్షం… డోళ్ళు ఢమ ఢమ… 🌸",
+        "అందరూ హ్యాపీ… ఇంటికి వెళ్ళారు! 🏠"
+      ],
+      chant: "సీతారాముల కల్యాణం… జై జై జై!",
+      chantHint: "Throw a little pinch of (pretend) flower petals in the air each time! 🌸",
+      lesson: "బలం ఉన్నా వినయంగా ఉండాలి. \"నేను ప్రయత్నించవచ్చా?\" అని అడగాలి.",
+      lessonEn: "Even strong people ask politely: \"May I try?\""
+    },
+    big: {
+      summary: "మిథిలలో శతానందుడు విశ్వామిత్రుడి కథ చెప్పారు: ఒకప్పుడు రాజుగా ఉన్న ఆయన, వసిష్ఠుడి తపశ్శక్తి చూసి, కోపాన్ని, ఆశను జయించి బ్రహ్మర్షి అయ్యారు. జనకుడు శివ ధనుస్సు కథ, పొలంలో దొరికిన సీత కథ చెప్పారు; ఆ విల్లు ఎక్కుపెట్టినవాడికే సీతను ఇస్తానన్నారు. రాముడు వినయంగా అనుమతి అడిగి, విల్లు ఎత్తి, ఎక్కుపెట్టగానే అది విరిగిపోయింది. దశరథుడు కుటుంబంతో వచ్చి, నలుగురు అన్నదమ్ములకూ పెళ్ళిళ్ళు జరిగాయి. తిరుగు ప్రయాణంలో పరశురాముడు విష్ణు ధనుస్సుతో సవాలు చేస్తే, రాముడు ప్రశాంతంగా దాన్ని ఎక్కుపెట్టాడు. అందరూ సంతోషంగా అయోధ్య చేరారు.",
+      summaryEn: "Vishwamitra's journey from king to Brahmarshi was told. Rama humbly lifted and broke Shiva's bow, and the four brothers married Sita, Urmila, Mandavi and Shrutakirti. Rama calmly met Parashurama's challenge, and everyone returned happily to Ayodhya, completing the Bala Kanda.",
+      characters: [
+        ["విశ్వామిత్రుడు", "కోపం గల రాజు నుంచి బ్రహ్మర్షిగా మారిన గొప్ప ముని. మారడానికి ఎప్పుడూ ఆలస్యం కాదు!", "From angry king to great sage 🔄"],
+        ["వసిష్ఠుడు & శబల", "ప్రశాంతమైన ముని, ఏది అడిగినా ఇచ్చే అద్భుత ఆవు.", "The calm sage and the magic cow 🐄"],
+        ["జనకుడు", "మిథిల రాజు, సీత నాన్న. రాజైనా స్వయంగా పొలం దున్నారు!", "A king who ploughs his own field 🌾"],
+        ["సీత", "భూమి నుంచి వచ్చిన జనకుడి కూతురు. \"జానకి\", \"మైథిలి\", \"వైదేహి\" అని కూడా పేర్లు.", "Earth's daughter, with many names 🌸"],
+        ["ఊర్మిళ, మాండవి, శ్రుతకీర్తి", "లక్ష్మణ, భరత, శత్రుఘ్నుల భార్యలు.", "The other three brides 💐"],
+        ["పరశురాముడు", "గొడ్డలి పట్టుకున్న వీర ముని. రాముడిని పరీక్షించి, విష్ణువని గుర్తించారు.", "The axe-carrying sage 🪓"]
+      ],
+      verse: {
+        source: "వాల్మీకి రామాయణం, బాలకాండ సర్గ 73: కన్యాదానం సమయంలో జనకుడి మాటలు",
+        text: "ఇయం సీతా మమ సుతా సహధర్మచరీ తవ ।\nప్రతీచ్ఛ చైనాం భద్రం తే పాణిం గృహ్ణీష్వ పాణినా ॥",
+        meaning: "ఈమె నా కూతురు సీత. ఇక నుంచి నీతో కలిసి ధర్మ మార్గంలో నడుస్తుంది. ఈమెను స్వీకరించు; నీకు శుభం కలుగుగాక. నీ చేతితో ఈమె చేయి పట్టుకో.",
+        meaningEn: "This is Sita, my daughter. She will walk the path of dharma with you. Accept her; may all good come to you. Take her hand in yours.",
+        note: "ఇప్పటికీ చాలా పెళ్ళిళ్ళలో కన్యాదానం సమయంలో ఈ శ్లోకం చదువుతారు. This verse is still recited at many weddings today."
+      },
+      lesson: {
+        title: "నిజమైన బలం (True strength)",
+        te: "రాముడి దగ్గర అంత బలం ఉన్నా, ముందు వినయంగా అనుమతి అడిగాడు. పరశురాముడు కోపంగా వచ్చినా, రాముడు ప్రశాంతంగా ఉన్నాడు. విశ్వామిత్రుడు తన కోపాన్ని జయించి గొప్పవారయ్యారు. నిజమైన బలం అంటే వినయం, ప్రశాంతత.",
+        en: "True strength means being humble and calm, and anyone can change for the better, like Vishwamitra did.",
+        today: "🏫 Game ఆడేటప్పుడు గెలిచినా, ఓడినా ప్రశాంతంగా \"good game!\" అని చెప్పండి. 🏠 ఎవరైనా కోపంగా మాట్లాడితే, రాముడిలా ముందు లోతుగా ఊపిరి తీసుకుని, ప్రశాంతంగా జవాబు చెప్పండి."
+      }
+    },
+    india: {
+      places: [
+        ["జనక్‌పుర్ ధామ్ (Janakpur Dham)", "Nepal", "తెల్లని పాలరాతి జానకీ మందిరం, పక్కనే \"వివాహ మండపం\". సీతారాముల పెళ్ళి ఇక్కడే జరిగిందని నమ్మకం."],
+        ["సీతామఢీ, పునౌరా ధామ్ (Sitamarhi)", "Bihar", "సీతమ్మ భూమి నుంచి వచ్చిన చోటు ఇదేనని సంప్రదాయ నమ్మకం. (Tradition.)"],
+        ["ధనుషా ధామ్ (Dhanusha Dham)", "Nepal", "విరిగిన శివ ధనుస్సు ముక్క ఇక్కడ పడిందని స్థానిక కథ. (Tradition.)"],
+        ["మహేంద్రగిరి (Mahendragiri)", "Odisha", "తూర్పు కనుమల్లో పరశురాముడి పర్వతం అని నమ్మకం. కొండ మీద పాత ఆలయాలు."],
+        ["భద్రాచలం & ఒంటిమిట్ట", "Telangana & Andhra Pradesh", "ప్రతి శ్రీరామనవమికి సీతారామ కల్యాణం: వేలాది మంది, ముత్యాల తలంబ్రాలు, పట్టు వస్త్రాలు!"]
+      ],
+      festivals: [
+        "<b>వివాహ పంచమి</b> (మార్గశిర శుద్ధ పంచమి): జనక్‌పుర్, అయోధ్యలలో సీతారాముల పెళ్ళి రోజుగా జరుపుకుంటారు.",
+        "<b>శ్రీరామనవమి కల్యాణం</b>: తెలుగు రాష్ట్రాల్లో రామనవమి రోజునే ఊరూరా సీతారామ కల్యాణం చేయడం ప్రత్యేక సంప్రదాయం.",
+        "<b>సీతా నవమి / జానకీ జయంతి</b> (వైశాఖ శుద్ధ నవమి): సీతమ్మ పుట్టిన రోజుగా కొన్ని ప్రాంతాల్లో జరుపుకుంటారు."
+      ],
+      culture: [
+        "<b>తలంబ్రాలు</b>: తెలుగు పెళ్ళిళ్ళలో వధూవరులు ఒకరి తల మీద ఒకరు పసుపు బియ్యం పోసుకోవడం. భద్రాచలంలో ముత్యాలతో!",
+        "త్యాగరాజు కృతి <b>\"సీతా కల్యాణ వైభోగమే\"</b> ఇప్పటికీ తెలుగు పెళ్ళిళ్ళలో పాడతారు.",
+        "చాలా తెలుగు పెళ్ళి శుభలేఖల మీద సీతారాముల బొమ్మ, తలంబ్రాల శ్లోకం ఉంటాయి.",
+        "<b>కూచిపూడి</b>లో \"సీతా కల్యాణం\" ఒక ప్రసిద్ధ నృత్య రూపకం."
+      ],
+      versions: [
+        "In Tulsidas' <b>Ramcharitmanas</b>, Rama and Sita first see each other in a flower garden (Pushpavatika), Sita is present at the bow ceremony, and she garlands Rama after the bow breaks. Valmiki doesn't describe a garden meeting or a garland at the bow.",
+        "In the Ramcharitmanas, <b>Parashurama</b> storms into the bow ceremony itself and argues with Lakshmana. In Valmiki, he meets Rama on the road home.",
+        "Many plays and folk versions show a grand <b>swayamvara</b> where Ravana himself fails to lift the bow. In Valmiki, kings had come and failed earlier, and Ravana isn't there.",
+        "🇹🇭 In Thailand's <b>Ramakien</b>, Sita is called <i>Nang Sida</i>."
+      ],
+      original: "Vishwamitra's story (Shabala, Vasishtha, his tapas and becoming Brahmarshi), Sita found in the furrow, the bow as the bride-price of valour, 5,000 men pulling the eight-wheeled cart, Rama asking permission, the bow breaking and everyone fainting except four, the four weddings, Janaka's \"iyam sita mama suta\" verse, Parashurama and Vishnu's bow on the road, and Bharata and Shatrughna going to Kekaya.",
+      later: "The Pushpavatika garden meeting, the garland at the bow, Parashurama arriving at the ceremony, Ravana at a swayamvara, and the exact sites (Janakpur, Sitamarhi, Dhanusha) come from later versions and tradition."
+    },
+    activity: {
+      quiz: [
+        ["Easy", "శివ ధనుస్సును విరిచింది ఎవరు?", "శ్రీరాముడు"],
+        ["Medium", "నలుగురు అన్నదమ్ములు ఎవరెవరిని పెళ్ళి చేసుకున్నారు?", "రాముడు–సీత, లక్ష్మణుడు–ఊర్మిళ, భరతుడు–మాండవి, శత్రుఘ్నుడు–శ్రుతకీర్తి"],
+        ["Harder", "సీతకు \"సీత\" అనే పేరు ఎలా వచ్చింది?", "జనకుడు పొలం దున్నుతుంటే నాగలి చాలులో (సీత = నాగలి చాలు) దొరికింది కాబట్టి."]
+      ],
+      craft: {
+        title: "Kalyanam time: paper garlands and talambralu 💐",
+        text: "Cut flower shapes from coloured paper and thread them on wool to make two little garlands (మాలలు). Mix a handful of rice with a pinch of turmeric and a few drops of water to make yellow talambralu, and let it dry. Put the garlands on two dolls or toys as Sita and Rama. The 3-year-old gently sprinkles talambralu while everyone sings \"సీతా కల్యాణ వైభోగమే\"; the 8-year-old is the purohit and reads Janaka's verse!"
+      },
+      dinner: {
+        te: "విశ్వామిత్రుడు కోపం గల రాజు నుంచి గొప్ప మునిగా మారారు. నువ్వు మార్చుకోవాలనుకునే ఒక అలవాటు ఏంటి? మేము (అమ్మా నాన్న) కూడా ఒకటి చెబుతాం!",
+        en: "Vishwamitra changed from an angry king into a great sage. What's one habit you'd like to change? (Parents, share one too!)"
+      }
+    },
+    next: "🎉 Bala Kanda complete! Next: Ayodhya Kanda begins. King Dasharatha decides to crown Rama…"
   }
 ];

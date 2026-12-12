@@ -52,6 +52,11 @@ body {
 .part-chip small { display: block; opacity: .85; font-size: 12px; }
 .part-chip[aria-current="true"] { background: var(--bg); color: var(--saffron); font-weight: 700; }
 .part-chip.soon { opacity: .6; cursor: default; }
+.kanda-label {
+  flex: 0 0 auto; align-self: center; writing-mode: vertical-rl; transform: rotate(180deg);
+  font-size: 11px; line-height: 1.2; padding: 4px 2px; opacity: .85;
+  border-left: 1px solid rgba(255,255,255,.4); margin-left: 4px;
+}
 
 /* Main */
 main { max-width: 920px; margin: 0 auto; padding: 18px 16px 40px; outline: none; }

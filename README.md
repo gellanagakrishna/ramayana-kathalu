@@ -18,9 +18,12 @@ Valmiki Ramayana told in simple Telugu (with English) for children ages 3–8 an
 2. నలుగురు రాకుమారుల జననం · Birth of the Four Princes (Bala Kanda, sargas 5–18)
 3. విశ్వామిత్రుడితో అడవికి · Into the Forest with Vishwamitra (Bala Kanda, sargas 18–30)
 4. మిథిలకు ప్రయాణం: గంగ, అహల్య · The Road to Mithila: Ganga and Ahalya (Bala Kanda, sargas 31–51)
+5. శివ ధనుస్సు, సీతారామ కల్యాణం · Shiva's Bow and Sita–Rama's Wedding (Bala Kanda, sargas 51–77)
+
+The full plan of 30 parts and how to add the next one are in [ROADMAP.md](ROADMAP.md).
 
 ## Adding a new part
-All story content lives in [`js/stories.js`](js/stories.js). Copy one part object, change its `id` and content, bump the `?v=` number on the script/CSS links in `index.html` (so browsers fetch the new files), and push. Then remove the matching entry from `UPCOMING` in `js/app.js`.
+Parts 1–5 are in [`js/stories.js`](js/stories.js); later parts each live in `js/parts/NN.js`. See [ROADMAP.md](ROADMAP.md) for the steps (`node tools/add-part.mjs` validates the parts and wires them in).
 
 ## Read-aloud tip
 Telugu read-aloud needs a Telugu voice on the device. Android/Chrome usually has one; on Windows add Telugu under *Settings → Time & language → Speech*.
