@@ -9,7 +9,7 @@
     { id: "india", ico: "🗺️", label: "భారతదేశం" },
     { id: "activity", ico: "🎨", label: "ఆటలు" }
   ];
-  const UPCOMING = [{ title: "మిథిలకు ప్రయాణం", titleEn: "The road to Mithila" }];
+  const UPCOMING = [{ title: "శివ ధనుస్సు, సీతారామ కల్యాణం", titleEn: "Shiva's bow and the wedding" }];
   const STORE_KEY = "ramayana-kathalu";
 
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -184,6 +184,11 @@
         `<span class="part-chip soon" aria-disabled="true">భాగం ${STORIES.length + i + 1} 🔜<small>${esc(u.titleEn)}</small></span>`).join("");
     nav.querySelectorAll("button[data-p]").forEach((b) =>
       b.addEventListener("click", () => go(+b.dataset.p, "listen")));
+    const active = nav.querySelector('[aria-current="true"]');
+    if (active) {
+      const a = active.getBoundingClientRect(), n = nav.getBoundingClientRect();
+      nav.scrollLeft += (a.left + a.width / 2) - (n.left + n.width / 2);
+    }
   }
 
   // ---------- storyteller mode (a parent tells the story) ----------

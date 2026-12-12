@@ -382,5 +382,140 @@ window.STORIES = [
       }
     },
     next: "Next: The road to Mithila: the story of Ganga coming down to Earth, Ahalya, and King Janaka's great bow!"
+  },
+
+  {
+    id: 4,
+    book: "వాల్మీకి రామాయణం · బాలకాండ",
+    title: "మిథిలకు ప్రయాణం: గంగ, అహల్య",
+    titleEn: "The Road to Mithila: Ganga and Ahalya",
+    sargas: "Sargas 31–51",
+    emoji: "🌊",
+    listen: {
+      te: [
+        "అనగనగా… సిద్ధాశ్రమంలో యజ్ఞం పూర్తయిన మర్నాడు ఉదయం… రాముడు, లక్ష్మణుడు విశ్వామిత్రుడి దగ్గరికి వచ్చి నమస్కరించారు… \"గురువుగారూ, ఇప్పుడు మేము ఏం చేయాలి?\"",
+        "[విశ్వామిత్రుడు చిరునవ్వుతో] \"మిథిల అనే నగరంలో జనక మహారాజు ఒక గొప్ప యజ్ఞం చేస్తున్నారు. అక్కడ ఒక అద్భుతమైన విల్లు ఉంది… శివుడి విల్లు! దాన్ని చూడడానికి వెళ్దాం పదండి!\"",
+        "అలా ముగ్గురూ ఉత్తరం వైపు నడక మొదలుపెట్టారు… ఆశ్రమంలోని మునులు కూడా బండ్లతో వెనకాలే వచ్చారు… పక్షులు, జింకలు కూడా కొంత దూరం సాగనంపాయి…",
+        "నడిచి నడిచి… సాయంత్రానికి గంగా నది ఒడ్డుకు చేరారు… తెల్లని నీళ్ళు… హంసలు… గల గల గల… అక్కడ రాముడు ఒక ప్రశ్న అడిగాడు…",
+        "[రాముడు ఆసక్తిగా] \"గురువుగారూ… ఈ గంగ ఆకాశంలో, భూమి మీద, పాతాళంలో… మూడు లోకాల్లోనూ ప్రవహిస్తుందంటారు కదా… ఆమె భూమి మీదకు ఎలా వచ్చింది?\"",
+        "విశ్వామిత్రుడు ఆ కథ చెప్పడం మొదలుపెట్టారు… పిల్లలూ, మీరు కూడా జాగ్రత్తగా వినండి…",
+        "చాలా కాలం క్రితం… అయోధ్యలో సగరుడు అనే రాజు ఉండేవాడు… రాముడి పూర్వీకుడు. ఆయనకు అరవై వేల మంది కొడుకులు! అవును… అరవై వేలు!",
+        "సగరుడు ఒక యజ్ఞం చేస్తుంటే… యజ్ఞపు గుర్రం మాయమైపోయింది! కొడుకులు దాని కోసం భూమి అంతా తవ్వి తవ్వి వెతికారు… తవ్వు తవ్వు తవ్వు…",
+        "చివరికి పాతాళంలో… కపిల మహర్షి తపస్సు చేస్తుంటే… పక్కనే గుర్రం మేస్తూ కనిపించింది. సగర పుత్రులు ఆలోచించకుండా… అహంకారంతో… \"నువ్వే దొంగవి!\" అంటూ ముని మీదకు పరుగెత్తారు…",
+        "కపిల మహర్షి \"హుం!\" అన్నారు… అంతే… ఆ అరవై వేల మంది బూడిద కుప్పగా మారిపోయారు… [కథకుడు మెల్లగా] పెద్దలను అవమానిస్తే ఏమవుతుందో చూశారా?",
+        "వాళ్ళకు మళ్ళీ స్వర్గం దొరకాలంటే… ఆకాశ గంగ ఆ బూడిద మీద ప్రవహించాలి. సగరుడి మనవడు అంశుమంతుడు ప్రయత్నించాడు… తర్వాత దిలీపుడు ప్రయత్నించాడు… ఎవరికీ సాధ్యం కాలేదు…",
+        "తర్వాత వచ్చాడు… భగీరథుడు! ఆయన ఒక్కటే అనుకున్నాడు… \"నేను వదలను!\" ఎన్నో ఏళ్ళు… చేతులు పైకెత్తి… గొప్ప తపస్సు చేశాడు…",
+        "బ్రహ్మదేవుడు ప్రత్యక్షమై వరం ఇచ్చారు… \"గంగ దిగి వస్తుంది… కానీ ఆమె వేగాన్ని భూమి తట్టుకోలేదు. శివుడు మాత్రమే పట్టుకోగలడు!\"",
+        "భగీరథుడు మళ్ళీ తపస్సు చేశాడు… ఈసారి శివుడి కోసం… శివుడు ప్రసన్నమై \"సరే… నేను పట్టుకుంటాను!\" అన్నారు…",
+        "ఆకాశం నుంచి గంగ… గర్వంగా… ఉరుకుతూ… ఢమ ఢమ ఢమ… భయంకరమైన వేగంతో దూకింది!… \"శివుడినే కొట్టుకుపోయేలా చేస్తాను!\" అనుకుంది…",
+        "కానీ శివుడు తన జటాజూటం… అంటే పొడవాటి జుట్టు ముడిని… విప్పి పట్టారు… గంగ ఆ జుట్టులో చిక్కుకుపోయింది! తిరిగి తిరిగి… బయటకు రాలేకపోయింది…",
+        "భగీరథుడు మళ్ళీ ప్రార్థించాడు… శివుడు నవ్వి… మెల్లగా గంగను ఏడు ధారలుగా వదిలారు… ఝరఝర… గల గల…",
+        "భగీరథుడి రథం ముందు… గంగ వెనక… చేపలు ఎగురుతూ… దేవతలు ఆకాశం నుంచి చూస్తూ… ఎంత అందమైన దృశ్యం!",
+        "దారిలో జహ్ను మహర్షి యజ్ఞం… గంగ ఆ యజ్ఞ భూమిని ముంచేసింది… జహ్ను ముని గంగను ఒక్క గుక్కలో తాగేశారు! గుటుక్!… దేవతలు ప్రార్థిస్తే… ఆయన తన చెవుల నుంచి గంగను బయటకు వదిలారు… అందుకే గంగకు \"జాహ్నవి\" అని పేరు!",
+        "చివరికి గంగ పాతాళం చేరి… ఆ బూడిద మీద ప్రవహించింది… సగర పుత్రులకు స్వర్గం దొరికింది! భగీరథుడు తెచ్చాడు కాబట్టి గంగకు \"భాగీరథి\" అని కూడా పేరు…",
+        "కథ విని రాముడు, లక్ష్మణుడు ఆశ్చర్యపోయారు… ఆ రాత్రి అక్కడే విశ్రాంతి తీసుకుని… మర్నాడు పడవలో గంగను దాటి… విశాల అనే నగరం మీదుగా ముందుకు సాగారు…",
+        "మిథిల దగ్గర… ఒక పాత, నిశ్శబ్దమైన ఆశ్రమం కనిపించింది… ఎవరూ లేరు… [రాముడు] \"గురువుగారూ, ఈ ఆశ్రమం ఎవరిది? ఇంత నిశ్శబ్దంగా ఉందేమిటి?\"",
+        "[విశ్వామిత్రుడు] \"ఇది గౌతమ మహర్షి ఆశ్రమం. ఆయన భార్య అహల్య. ఒక పొరపాటు జరిగినప్పుడు గౌతముడు కోపంతో శాపం ఇచ్చారు… 'ఎవరి కంటికీ కనిపించకుండా… గాలి మాత్రమే తింటూ… ఇక్కడే తపస్సు చేస్తూ ఉండు. రాముడు వచ్చినప్పుడు నీకు మళ్ళీ మంచి రోజులు వస్తాయి' అని.\"",
+        "రాముడు ఆశ్రమంలోకి అడుగు పెట్టాడు… అంతే… మంచు వెనకనుంచి చంద్రుడు బయటకు వచ్చినట్టు… పొగ వెనకనుంచి మంట వెలిగినట్టు… అహల్య వెలుగుతో కనిపించింది!",
+        "రాముడు, లక్ష్మణుడు వినయంగా వంగి… అహల్య పాదాలకు నమస్కారం చేశారు… అహల్య ఆనందంగా వాళ్ళకు అతిథి సత్కారం చేసింది… ఆకాశం నుంచి పూల వర్షం… గౌతమ మహర్షి కూడా తిరిగి వచ్చి… సంతోషంగా అహల్యను మళ్ళీ కలిశారు…",
+        "తర్వాత… మిథిల నగరం! జనక మహారాజు స్వయంగా ఎదురొచ్చి స్వాగతం పలికారు… [జనకుడు ఆశ్చర్యంగా] \"మహర్షీ… దేవతల్లా మెరిసిపోతున్న ఈ ఇద్దరు అబ్బాయిలు ఎవరు?\"",
+        "జనకుడి పురోహితుడు శతానందుడు… అహల్య కొడుకు! తన అమ్మ మళ్ళీ వెలుగులోకి వచ్చిందని విని… ఆయన కళ్ళలో ఆనంద బాష్పాలు… \"రామా… నీకు ధన్యవాదాలు!\"",
+        "ఇప్పుడు అందరి మనసులో ఒకటే ప్రశ్న… ఎవరూ కనీసం ఎత్తలేని ఆ శివ ధనుస్సు… దాన్ని రాముడు ఏం చేస్తాడు?…",
+        "ఈ రోజు కథ ఇంతే… వదలని భగీరథుడు గంగను తెచ్చాడు… వినయంగల రాముడు అహల్యకు వెలుగు తెచ్చాడు!",
+        "రేపు ఏమి జరిగిందో వినుదాం!"
+      ],
+      en: [
+        "After the yagna, Vishwamitra said, \"King Janaka of Mithila is holding a great yagna, and he has a wonderful bow, Shiva's bow! Let's go and see it.\" So they walked north and reached the bank of the Ganga. Rama asked, \"How did Ganga, who flows in sky, earth and the underworld, come down to Earth?\"",
+        "Vishwamitra told the story. Long ago, King Sagara of Ayodhya, Rama's ancestor, had sixty thousand sons. When his yagna horse vanished, they dug through the whole earth looking for it. Deep below, they found it near the sage Kapila. Without thinking, they proudly called him a thief and rushed at him. Kapila said just \"Hum!\" and they turned into a heap of ash.",
+        "Only the heavenly Ganga flowing over the ashes could free them. Sagara's grandson and great-grandson tried and failed. Then came Bhagiratha, who never gave up. After years of tapas, Brahma agreed, but said only Shiva could catch Ganga's force. Bhagiratha prayed again, and Shiva agreed.",
+        "Ganga leapt down proudly, thinking she would sweep Shiva away, but Shiva caught her in his matted hair and she couldn't get out! At Bhagiratha's prayer, Shiva gently let her flow. Ganga followed Bhagiratha's chariot. On the way, sage Jahnu drank her up when she flooded his yagna, then released her from his ears, so she is called Jahnavi. At last she flowed over the ashes and freed Sagara's sons. Because Bhagiratha brought her, she is also called Bhagirathi.",
+        "Near Mithila they found the quiet ashram of sage Gautama. Vishwamitra explained that, after a wrong was done, Gautama had cursed his wife Ahalya to stay there unseen by anyone, living on air, until Rama came. When Rama stepped in, Ahalya appeared, shining like the moon coming out from behind mist. Rama and Lakshmana humbly touched her feet, she welcomed them, flowers rained from the sky, and Gautama returned to her.",
+        "In Mithila, King Janaka welcomed them and asked, \"Who are these two shining boys?\" His priest Shatananda, Ahalya's son, wept with joy to hear about his mother. Now everyone wondered: what would Rama do with Shiva's mighty bow, which no one could even lift?"
+      ]
+    },
+    little: {
+      lines: [
+        "రాముడు, లక్ష్మణుడు… నడక నడక… 🚶🚶",
+        "ఆకాశం నుంచి గంగమ్మ… ఢమ ఢమ… దూకింది! 🌊",
+        "శివయ్య జుట్టులో… చిక్కుకుంది! 😄",
+        "నెమ్మదిగా… గల గల… భూమి మీదకు వచ్చింది.",
+        "అహల్యమ్మ వెలుగుతో వచ్చింది… ✨",
+        "రాముడు \"నమస్కారం\" అన్నాడు… 🙏"
+      ],
+      chant: "హర హర గంగే! జై శ్రీరామ్!",
+      chantHint: "Wave your arms down like a waterfall while you say it! 🌊",
+      lesson: "వదలకుండా ప్రయత్నం చేయాలి. అందరికీ నమస్కారం చేయాలి.",
+      lessonEn: "Keep trying, and be polite to everyone."
+    },
+    big: {
+      summary: "యజ్ఞం తర్వాత విశ్వామిత్రుడు రామలక్ష్మణులను శివ ధనుస్సు చూపించడానికి మిథిలకు తీసుకెళ్ళారు. గంగా తీరంలో రాముడు అడగ్గా, గంగ భూమికి ఎలా వచ్చిందో చెప్పారు. సగరుడి అరవై వేల కొడుకులు కపిల మునిని అవమానించి బూడిదయ్యారు. వాళ్ళను కాపాడడానికి భగీరథుడు గొప్ప తపస్సు చేసి గంగను భూమికి తెచ్చాడు; శివుడు గంగను తన జటలో పట్టుకున్నారు. తర్వాత గౌతమ ఆశ్రమంలో, శాపం వల్ల ఎవరికీ కనిపించకుండా తపస్సు చేస్తున్న అహల్య రాముడి రాకతో మళ్ళీ వెలుగులోకి వచ్చింది. చివరికి వాళ్ళు మిథిల చేరి జనక మహారాజును కలిశారు.",
+      summaryEn: "On the way to Mithila, Vishwamitra told how Bhagiratha's determination brought Ganga to Earth, with Shiva catching her in his hair. At Gautama's ashram, Ahalya was freed from her curse when Rama arrived, and the travellers reached King Janaka's court.",
+      characters: [
+        ["సగరుడు", "అయోధ్య రాజు, రాముడి పూర్వీకుడు. అరవై వేల మంది కొడుకులు!", "60,000 sons! 😲"],
+        ["కపిల మహర్షి", "పాతాళంలో తపస్సు చేసే గొప్ప ముని.", "Don't disturb a meditating sage!"],
+        ["భగీరథుడు", "ఎన్నిసార్లు కష్టం వచ్చినా వదలని రాజు.", "The never-give-up champion 🏆"],
+        ["గంగ", "ఆకాశ నది. కొంచెం గర్వం, కానీ అందరినీ పవిత్రం చేస్తుంది.", "The river from the sky 🌊"],
+        ["శివుడు", "గంగను తన జుట్టులో పట్టుకున్న దేవుడు.", "The best hair in the universe 😄"],
+        ["జహ్ను మహర్షి", "గంగను గుటుక్కున తాగేసిన ముని!", "Took the world's biggest gulp"],
+        ["అహల్య", "గౌతముడి భార్య. ఓర్పుతో తపస్సు చేసి, రాముడి రాకతో వెలుగులోకి వచ్చింది.", "Patient and shining ✨"],
+        ["జనకుడు, శతానందుడు", "మిథిల రాజు జనకుడు; ఆయన పురోహితుడు శతానందుడు అహల్య కొడుకు.", "Mithila's welcoming hosts"]
+      ],
+      verse: {
+        source: "వాల్మీకి రామాయణం, బాలకాండ సర్గ 49: రామలక్ష్మణులు అహల్యకు నమస్కరించడం",
+        text: "రాఘవౌ తు తతస్తస్యాః పాదౌ జగృహతుస్తదా ।\nస్మరన్తీ గౌతమవచః ప్రతిజగ్రాహ సా హి తౌ ॥",
+        meaning: "అప్పుడు రఘువంశపు అన్నదమ్ములిద్దరూ (రామలక్ష్మణులు) ఆమె పాదాలు పట్టి నమస్కరించారు. గౌతముడి మాటలు గుర్తు చేసుకుంటూ ఆమె వాళ్ళను అతిథులుగా ఆదరించింది.",
+        meaningEn: "Then the two princes of Raghu's line touched her feet in respect. Remembering Gautama's words, she welcomed them as honoured guests.",
+        note: "అందరూ దూరంగా ఉన్న అహల్యకు రాముడు గౌరవం చూపించాడు. Rama showed respect to someone everyone else had stayed away from."
+      },
+      lesson: {
+        title: "భగీరథ ప్రయత్నం (Never give up)",
+        te: "తెలుగులో \"భగీరథ ప్రయత్నం\" అనే మాట ఉంది: చాలా కష్టమైన పనిని వదలకుండా చేయడం. భగీరథుడి ముందు ఇద్దరు ఓడిపోయారు, కానీ ఆయన వదల్లేదు. రాముడు ఇంకో పాఠం నేర్పాడు: అందరినీ గౌరవించడం.",
+        en: "\"Bhagiratha prayatnam\" is a Telugu saying for a huge effort that never gives up. And like Rama, we show respect to everyone, especially people others leave out.",
+        today: "🏫 ఒక కష్టమైన math లెక్క లేదా కొత్త పదం… మూడుసార్లు ప్రయత్నించండి; అదే మీ భగీరథ ప్రయత్నం! 🏠 ఎవరైనా ఒంటరిగా ఉంటే, రాముడిలా వాళ్ళను పలకరించండి."
+      }
+    },
+    india: {
+      places: [
+        ["గంగోత్రి, గోముఖ్ (Gangotri, Gaumukh)", "Uttarakhand", "హిమాలయాల్లో భాగీరథి నది పుట్టే చోటు. మంచు కొండలు, గంగోత్రి ఆలయం. పక్కనే భగీరథ శిల ఉందని నమ్మకం."],
+        ["దేవప్రయాగ (Devprayag)", "Uttarakhand", "భాగీరథి, అలకనంద కలిసి \"గంగ\"గా మారే చోటు. రెండు రంగుల నీళ్ళు కలవడం చూడవచ్చు!"],
+        ["గంగాసాగర్ (Ganga Sagar)", "West Bengal", "గంగ సముద్రంలో కలిసే చోటు. కపిల ముని ఆలయం ఉంది; సగర పుత్రుల కథకు ఇదే చోటని సంప్రదాయం."],
+        ["వైశాలి (Vaishali)", "Bihar", "వాల్మీకి చెప్పిన \"విశాల\" నగరం ఇదేనని సాధారణంగా భావిస్తారు."],
+        ["అహల్యా స్థాన్ (Ahalya Sthan), Darbhanga", "Bihar", "అహల్య ఆశ్రమం ఇక్కడేనని స్థానిక సంప్రదాయం. (Tradition.)"],
+        ["జనక్‌పుర్ (Janakpur)", "Nepal", "మిథిల రాజధాని అని నమ్మకం. అందమైన తెల్లని జానకీ మందిరం! (Mithila region spans Bihar and Nepal.)"]
+      ],
+      festivals: [
+        "<b>గంగా దసరా</b> (జ్యేష్ఠ శుద్ధ దశమి): గంగ భూమికి దిగి వచ్చిన రోజుగా జరుపుకుంటారు.",
+        "<b>దీపావళి గంగా స్నానం</b>: నరక చతుర్దశి తెల్లవారుజామున తలంటు స్నానం చేసి \"గంగా స్నానం అయిందా?\" అని పలకరించుకోవడం తెలుగు ఇళ్ళ ఆచారం.",
+        "<b>కార్తీక పౌర్ణమి</b>: నదుల్లో దీపాలు వదలడం. <b>గోదావరి, కృష్ణా పుష్కరాలు</b>: పన్నెండేళ్ళకు ఒకసారి నది పండుగ."
+      ],
+      culture: [
+        "తెలుగు వాళ్ళు గోదావరిని <b>దక్షిణ గంగ</b> అని పిలుస్తారు.",
+        "<b>కాశీ యాత్ర</b> చేసి వచ్చిన పెద్దలు రాగి చెంబుల్లో గంగా జలం తెచ్చి ఇంట్లో పూజలో వాడతారు.",
+        "<b>మధుబని (మిథిల) చిత్రకళ</b>: సీతమ్మ పుట్టిన మిథిల ప్రాంతపు ప్రసిద్ధ జానపద చిత్రాలు: చేపలు, నెమళ్ళు, సూర్యుడు, సీతారాముల పెళ్ళి!"
+      ],
+      versions: [
+        "In many later retellings, such as the <b>Adhyatma Ramayana</b>, Tulsidas' <b>Ramcharitmanas</b> and <b>Kamba Ramayanam</b>, Ahalya is turned into <b>a stone</b> and comes back to life when Rama's feet touch it. That's the version most kids hear in cartoons!",
+        "In <b>Valmiki's text</b>, she is not a stone: she lives unseen by everyone, fasting and doing penance, and shines again when Rama arrives. Rama and Lakshmana touch <i>her</i> feet in respect.",
+        "The Ganga story is also told in the <b>Mahabharata</b> and several <b>Puranas</b>, with small differences."
+      ],
+      original: "Vishwamitra's plan to see Shiva's bow, Rama's question about Ganga, Sagara's 60,000 sons and Kapila, Anshuman, Dilipa and Bhagiratha, Brahma's warning, Shiva catching Ganga in his hair, Jahnu drinking her (Jahnavi), the ashes freed, Vishala, Ahalya's curse to live unseen, Rama and Lakshmana touching her feet, Gautama's return, Janaka's welcome, and Shatananda's joy.",
+      later: "Ahalya turned to stone and freed by the touch of Rama's foot comes from later retellings. The exact modern sites (Gangasagar for Kapila, Ahalya Sthan, Janakpur) are traditions."
+    },
+    activity: {
+      quiz: [
+        ["Easy", "గంగను భూమి మీదకు తెచ్చిన రాజు ఎవరు?", "భగీరథుడు (Bhagiratha)"],
+        ["Medium", "ఆకాశం నుంచి దూకిన గంగను శివుడు ఎక్కడ పట్టుకున్నారు?", "తన జటాజూటంలో (his long matted hair)"],
+        ["Harder", "గంగకు \"జాహ్నవి\", \"భాగీరథి\" అనే పేర్లు ఎలా వచ్చాయి?", "జహ్ను ముని తాగి చెవుల నుంచి వదిలారు కాబట్టి జాహ్నవి; భగీరథుడు తెచ్చాడు కాబట్టి భాగీరథి."]
+      ],
+      craft: {
+        title: "Ganga waterfall from Shiva's hair 🌊",
+        text: "Draw Shiva's face on a paper plate and glue a big swirl of brown yarn or paper strips on top for his hair. Tape long blue and white ribbons (or strips of a blue plastic bag) so they spill out of the hair like a waterfall. The 3-year-old sticks on fish cut-outs along the ribbons; the 8-year-old draws a Madhubani-style border of fish and leaves around the plate and labels it \"భాగీరథి\"."
+      },
+      dinner: {
+        te: "భగీరథుడు ఎన్నో ఏళ్ళు వదలకుండా ప్రయత్నించాడు. నువ్వు ఏదైనా పని మొదట రాకపోయినా, మళ్ళీ మళ్ళీ ప్రయత్నించి నేర్చుకున్నావా? అది ఏంటి?",
+        en: "Bhagiratha never gave up. What's something you couldn't do at first, but kept trying until you could?"
+      }
+    },
+    next: "Next: Shiva's great bow, Vishwamitra's own amazing story, and Sita and Rama's wedding!"
   }
 ];

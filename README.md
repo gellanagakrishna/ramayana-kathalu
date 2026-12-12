@@ -17,6 +17,7 @@ Valmiki Ramayana told in simple Telugu (with English) for children ages 3–8 an
 1. రామాయణం ఎలా పుట్టింది? · How the Ramayana Began (Bala Kanda, sargas 1–4)
 2. నలుగురు రాకుమారుల జననం · Birth of the Four Princes (Bala Kanda, sargas 5–18)
 3. విశ్వామిత్రుడితో అడవికి · Into the Forest with Vishwamitra (Bala Kanda, sargas 18–30)
+4. మిథిలకు ప్రయాణం: గంగ, అహల్య · The Road to Mithila: Ganga and Ahalya (Bala Kanda, sargas 31–51)
 
 ## Adding a new part
 All story content lives in [`js/stories.js`](js/stories.js). Copy one part object, change its `id` and content, bump the `?v=` number on the script/CSS links in `index.html` (so browsers fetch the new files), and push. Then remove the matching entry from `UPCOMING` in `js/app.js`.
