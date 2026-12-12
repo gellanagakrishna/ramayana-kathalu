@@ -19,7 +19,7 @@ Valmiki Ramayana told in simple Telugu (with English) for children ages 3–8 an
 3. విశ్వామిత్రుడితో అడవికి · Into the Forest with Vishwamitra (Bala Kanda, sargas 18–30)
 
 ## Adding a new part
-All story content lives in [`js/stories.js`](js/stories.js). Copy one part object, change its `id` and content, and push. Then remove the matching entry from `UPCOMING` in `js/app.js`.
+All story content lives in [`js/stories.js`](js/stories.js). Copy one part object, change its `id` and content, bump the `?v=` number on the script/CSS links in `index.html` (so browsers fetch the new files), and push. Then remove the matching entry from `UPCOMING` in `js/app.js`.
 
 ## Read-aloud tip
 Telugu read-aloud needs a Telugu voice on the device. Android/Chrome usually has one; on Windows add Telugu under *Settings → Time & language → Speech*.
