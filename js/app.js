@@ -442,7 +442,7 @@
       <div class="next">
         <div>
           ${done ? '<div class="done-badge">✅ ఈ భాగం విన్నాం!</div>' : ""}
-          <div class="en-text">🔜 ${esc(s.next)}</div>
+          <div class="en-text">${nextStory ? "🔜 " : ""}${esc(s.next)}</div>
         </div>
         ${nextStory
           ? `<button class="btn" id="go-next">తర్వాతి భాగం ▶</button>`

@@ -13,14 +13,39 @@ Valmiki Ramayana told in simple Telugu (with English) for children ages 3–8 an
 - 🗺️ **భారతదేశం**: real places, festivals, Telugu culture, and other versions of the story, marked as original text or later/folk tradition
 - 🎨 **ఆటలు**: quiz with tap-to-reveal answers, a craft, and a dinner-table question
 
-## Parts so far
-1. రామాయణం ఎలా పుట్టింది? · How the Ramayana Began (Bala Kanda, sargas 1–4)
-2. నలుగురు రాకుమారుల జననం · Birth of the Four Princes (Bala Kanda, sargas 5–18)
-3. విశ్వామిత్రుడితో అడవికి · Into the Forest with Vishwamitra (Bala Kanda, sargas 18–30)
-4. మిథిలకు ప్రయాణం: గంగ, అహల్య · The Road to Mithila: Ganga and Ahalya (Bala Kanda, sargas 31–51)
-5. శివ ధనుస్సు, సీతారామ కల్యాణం · Shiva's Bow and Sita–Rama's Wedding (Bala Kanda, sargas 51–77)
+## All 30 parts (complete!)
+1. రామాయణం ఎలా పుట్టింది? · How the Ramayana Began (బాలకాండ, Sargas 1–4)
+2. నలుగురు రాకుమారుల జననం · Birth of the Four Princes (బాలకాండ, Sargas 5–18)
+3. విశ్వామిత్రుడితో అడవికి · Into the Forest with Vishwamitra (బాలకాండ, Sargas 18–30)
+4. మిథిలకు ప్రయాణం: గంగ, అహల్య · The Road to Mithila: Ganga and Ahalya (బాలకాండ, Sargas 31–51)
+5. శివ ధనుస్సు, సీతారామ కల్యాణం · Shiva's Bow and Sita–Rama's Wedding (బాలకాండ, Sargas 51–77)
+6. పట్టాభిషేకం, కైకేయి రెండు వరాలు · The Coronation and Kaikeyi's Two Boons (అయోధ్యాకాండ, Sargas 1–19)
+7. అడవికి ప్రయాణం: గుహుడు, చిత్రకూటం · Into the Forest: Guha and Chitrakuta (అయోధ్యాకాండ, Sargas 20–56)
+8. దశరథుడి దుఃఖం, భరతుడి రాక · Dasharatha's Sorrow and Bharata's Return (అయోధ్యాకాండ, Sargas 57–92)
+9. భరతుడు, రాముడి పాదుకలు · Bharata and the Paadukas (అయోధ్యాకాండ, Sargas 93–119)
+10. దండకారణ్యం, అగస్త్యుడు, పంచవటి · Dandaka Forest, Agastya and Panchavati (అరణ్యకాండ, Sargas 1–15)
+11. శూర్పణఖ, ఖరుడి సైన్యం · Shurpanakha and Khara (అరణ్యకాండ, Sargas 16–37)
+12. బంగారు జింక, వీర జటాయువు · The Golden Deer and Brave Jatayu (అరణ్యకాండ, Sargas 38–56)
+13. సీత కోసం వెతుకులాట: కబంధుడు, శబరి · Searching for Sita: Kabandha and Shabari (అరణ్యకాండ, Sargas 57–75)
+14. హనుమంతుడు రాముడిని కలవడం · Hanuman Meets Rama (కిష్కింధకాండ, Sargas 1–11)
+15. వాలి, సుగ్రీవుడు · Vali and Sugriva (కిష్కింధకాండ, Sargas 12–26)
+16. వర్షాకాలం, రాముడి ఉంగరం · The Rainy Season and Rama's Ring (కిష్కింధకాండ, Sargas 27–47)
+17. సంపాతి, హనుమంతుడి దాగిన బలం · Sampati and Hanuman's Hidden Power (కిష్కింధకాండ, Sargas 48–67)
+18. హనుమంతుడి మహా లంఘనం · Hanuman's Great Leap (సుందరకాండ, Sargas 1–13)
+19. హనుమంతుడు సీతను చూడడం · Hanuman Finds Sita (సుందరకాండ, Sargas 14–40)
+20. రావణుడి సభలో హనుమంతుడు · Hanuman in Ravana's Court (సుందరకాండ, Sargas 41–58)
+21. "సీతను చూశాను!" · "I Have Seen Sita!" (సుందరకాండ, Sargas 59–68)
+22. విభీషణ శరణాగతి · Vibhishana Comes to Rama (యుద్ధకాండ, Sargas 1–20)
+23. లంకకు వారధి · Building the Bridge to Lanka (యుద్ధకాండ, Sargas 21–40)
+24. అంగదుడి సందేశం, ఇంద్రజిత్తు నాగపాశం · Angada's Message and Indrajit (యుద్ధకాండ, Sargas 41–58)
+25. కుంభకర్ణుడు నిద్ర లేవడం · Kumbhakarna Wakes Up (యుద్ధకాండ, Sargas 59–72)
+26. లక్ష్మణుడు, సంజీవని పర్వతం · Lakshmana and the Sanjeevani Mountain (యుద్ధకాండ, Sargas 73–103)
+27. ఆదిత్య హృదయం, రామ విజయం · Aditya Hrudayam and Rama's Victory (యుద్ధకాండ, Sargas 104–111)
+28. సీతారాముల కలయిక, పుష్పక విమానం · Sita and Rama Together Again (యుద్ధకాండ, Sargas 112–123)
+29. అయోధ్యకు తిరిగి రాక: శ్రీరామ పట్టాభిషేకం · Home to Ayodhya: Sri Rama Pattabhishekam (యుద్ధకాండ, Sargas 124–128)
+30. లవకుశులు రామాయణం పాడడం · Lava and Kusha Sing the Ramayana (ఉత్తరకాండ, Selected episodes)
 
-The full plan of 30 parts and how to add the next one are in [ROADMAP.md](ROADMAP.md).
+All 30 parts are written. The writing rules and tooling are in [ROADMAP.md](ROADMAP.md).
 
 ## Adding a new part
 Parts 1–5 are in [`js/stories.js`](js/stories.js); later parts each live in `js/parts/NN.js`. See [ROADMAP.md](ROADMAP.md) for the steps (`node tools/add-part.mjs` validates the parts and wires them in).
