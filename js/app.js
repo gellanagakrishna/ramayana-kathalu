@@ -91,9 +91,11 @@
   }
   const isEdge = /Edg\//.test(navigator.userAgent);
   const isWindows = /Windows/.test(navigator.userAgent);
+  const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   function noTeluguHelp() {
     if (isWindows && !isEdge) return "This browser has no Telugu voice. On Windows, open this page in Microsoft Edge (it has Telugu voices built in), or tap \"Listen in English\". You can also use 📖 storyteller mode and read it yourself.";
     if (isWindows) return "No Telugu voice found. In Edge, Telugu voices are online voices, so check your internet connection and reload. Or tap \"Listen in English\".";
+    if (isIOS) return "iPhone and iPad don't have a Telugu read-aloud voice, so Telugu can't be read out on this device yet. Tap \"Listen in English\" (turn off the silent switch on the side of the iPhone first), or use 📖 storyteller mode and read it to the kids.";
     return "No Telugu voice found on this device. On Android, install Telugu in Settings → Text-to-speech (Google). On iPhone/iPad, Telugu read-aloud isn't available yet. Tap \"Listen in English\", or use 📖 storyteller mode.";
   }
   function showSoundProblem(msg) {
@@ -150,7 +152,7 @@
       if (speaking === started && speaking && !speaking.started) {
         stopSpeech();
         showSoundProblem(lang === "te" ? noTeluguHelp()
-          : "The device didn't start speaking. Check the volume and that the tab isn't muted, then try again. Restarting the browser can help too.");
+          : (isIOS ? "The iPhone didn't start speaking. Turn off the silent switch on the side of the iPhone, turn the volume up, and try again." : "The device didn't start speaking. Check the volume and that the tab isn't muted, then try again. Restarting the browser can help too."));
       }
     }, 4000);
   }
