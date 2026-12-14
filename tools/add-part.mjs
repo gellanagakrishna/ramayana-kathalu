@@ -55,6 +55,16 @@ for (const s of stories) {
 }
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
 
+// `node tools/add-part.mjs --export-te` prints the Telugu listen text of every part as JSON
+// (used by tools/make-audio.py to record the Telugu audio).
+if (process.argv.includes("--export-te")) {
+  const clean = (t) => t.replace(/\[[^\]]*\]/g, " ").replace(/[“”"]/g, "")
+    .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, "").replace(/\s+/g, " ").trim();
+  const out = stories.map((s) => ({ key: `${s.bookId}:${s.id}`, book: s.bookId, id: s.id, paras: s.listen.te.map(clean) }));
+  process.stdout.write(JSON.stringify(out));
+  process.exit(0);
+}
+
 // Wire part files into index.html and bump the cache version.
 const indexPath = path.join(root, "index.html");
 let html = fs.readFileSync(indexPath, "utf8");

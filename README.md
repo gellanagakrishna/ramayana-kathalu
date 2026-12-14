@@ -88,6 +88,9 @@ All 30 parts are written. The writing rules and tooling are in [ROADMAP.md](ROAD
 ## Adding a new part
 The books are listed in [`js/books.js`](js/books.js). Ramayana parts 1–5 are in [`js/stories.js`](js/stories.js), later ones in `js/parts/NN.js`; Mahabharata parts live in `js/mahabharata/NN.js` (with `bookId: "mahabharata"`), planned in [`js/roadmap-mahabharata.js`](js/roadmap-mahabharata.js). See [ROADMAP.md](ROADMAP.md) for the steps (`node tools/add-part.mjs` validates the parts and wires them in).
 
+## Telugu audio
+The Telugu "Listen" button plays recorded audio from `audio/<book>/<NN>/<PP>.mp3` (Microsoft's te-IN Shruti neural voice, made with the open-source edge-tts tool), so it works on iPhone and other devices with no Telugu voice. After adding or changing a part, run `python tools/make-audio.py` (it re-records only changed paragraphs and updates `js/audio-manifest.js`), then `node tools/add-part.mjs`.
+
 ## Read-aloud tip
 Telugu read-aloud needs a Telugu voice on the device. Android/Chrome usually has one; on Windows add Telugu under *Settings → Time & language → Speech*.
 

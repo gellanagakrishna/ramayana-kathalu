@@ -117,6 +117,59 @@
   function speakable(text) {
     return text.replace(/\[[^\]]*\]/g, " ").replace(/[“”"]/g, "").replace(/\s+/g, " ").trim();
   }
+  // ---------- recorded Telugu audio (works on every device, including iPhone) ----------
+  const player = typeof Audio !== "undefined" ? new Audio() : null;
+  if (player) player.preload = "auto";
+  const pad2 = (n) => String(n).padStart(2, "0");
+  function recordedTe(story) {
+    if (!player || !BOOK || !story) return null;
+    const hashes = window.AUDIO_TE && window.AUDIO_TE[`${BOOK.id}:${story.id}`];
+    return hashes && hashes.length === story.listen.te.length ? hashes : null;
+  }
+  function startRecorded(story, hashes) {
+    speaking = { lang: "te", audio: true, hashes, story, idx: 0, paused: false };
+    playPara();
+    updatePlayer();
+    const started = speaking;
+    setTimeout(() => {
+      if (speaking === started && speaking && !speaking.started) {
+        stopSpeech();
+        showSoundProblem("The Telugu audio didn't start. Check the internet connection and the volume (on iPhone, turn off the silent switch), then try again.");
+      }
+    }, 12000);
+  }
+  function playPara() {
+    if (!speaking || !speaking.audio) return;
+    const run = speaking;
+    const i = run.idx;
+    if (i >= run.hashes.length) { stopSpeech(); markDone(run.story.id); return; }
+    player.onplaying = () => {
+      if (speaking !== run) return;
+      run.started = true;
+      const note = $("#voice-note");
+      if (note && note.classList.contains("warn")) { note.classList.remove("warn"); updateVoiceNote(); }
+      highlight("te", i);
+    };
+    player.onended = () => {
+      if (speaking !== run) return;
+      run.idx += 1;
+      setTimeout(playPara, 350);
+    };
+    player.onerror = () => {
+      if (speaking !== run) return;
+      stopSpeech();
+      showSoundProblem("Couldn't load the Telugu audio. Check the internet connection and try again.");
+    };
+    player.src = `audio/${BOOK.id}/${pad2(run.story.id)}/${pad2(i + 1)}.mp3?h=${run.hashes[i]}`;
+    player.playbackRate = rate / 0.9;
+    const pr = player.play();
+    if (pr && pr.catch) pr.catch((e) => {
+      if (speaking !== run || (e && e.name === "AbortError")) return;
+      stopSpeech();
+      showSoundProblem("The browser blocked the audio. Tap the Telugu button again (on iPhone, turn off the silent switch).");
+    });
+  }
+
   // Split a paragraph into shorter sentences: some browsers stop long utterances early.
   function sentences(text) {
     const parts = text.split(/(?<=[.!?।…])\s+/).filter(Boolean);
@@ -125,6 +178,7 @@
 
   function stopSpeech() {
     if (synth) synth.cancel();
+    if (player && speaking && speaking.audio) { player.onended = player.onerror = player.onplaying = null; player.pause(); }
     clearInterval(keepAlive);
     speaking = null;
     document.querySelectorAll(".story p.now").forEach((el) => el.classList.remove("now"));
@@ -132,8 +186,12 @@
   }
 
   function startSpeech(lang) {
-    if (!synth) { showSoundProblem("This browser can't read aloud. Try Chrome or Edge, or use 📖 storyteller mode."); return; }
     stopSpeech();
+    if (lang === "te") {
+      const hashes = recordedTe(current());
+      if (hashes) { startRecorded(current(), hashes); return; }
+    }
+    if (!synth) { showSoundProblem("This browser can't read aloud. Try Chrome or Edge, or use 📖 storyteller mode."); return; }
     if (lang === "te" && !voiceFor("te")) { showSoundProblem(noTeluguHelp()); return; }
     const story = current();
     const paras = lang === "te" ? story.listen.te : story.listen.en;
@@ -192,6 +250,12 @@
   }
 
   function togglePause() {
+    if (speaking && speaking.audio) {
+      if (speaking.paused) { player.play(); speaking.paused = false; }
+      else { player.pause(); speaking.paused = true; }
+      updatePlayer();
+      return;
+    }
     if (!synth || !speaking) return;
     if (speaking.paused) { synth.resume(); speaking.paused = false; }
     else { synth.pause(); speaking.paused = true; }
@@ -219,6 +283,10 @@
   function updateVoiceNote() {
     const note = $("#voice-note");
     if (!note) return;
+    if (recordedTe(current())) {
+      if (!note.classList.contains("warn")) note.textContent = "🎧 తెలుగు ఆడియో రికార్డ్ చేసి ఉంది · Recorded Telugu audio: plays on any phone or computer.";
+      return;
+    }
     if (!synth) {
       note.textContent = "This browser can't read aloud. A parent can read the story below. 💛";
       return;
@@ -634,7 +702,7 @@
       $("#btn-en").addEventListener("click", () => startSpeech("en"));
       $("#btn-pause").addEventListener("click", togglePause);
       $("#btn-stop").addEventListener("click", stopSpeech);
-      $("#rate").addEventListener("input", (e) => { rate = parseFloat(e.target.value); save({ rate }); });
+      $("#rate").addEventListener("input", (e) => { rate = parseFloat(e.target.value); save({ rate }); if (player && speaking && speaking.audio) player.playbackRate = rate / 0.9; });
       $("#toggle-en").addEventListener("click", () => showEnglish($("#en-story").hidden));
     }
     if (t === "little") $("#say-chant").addEventListener("click", () => sayOnce(s.little.chant, "te"));

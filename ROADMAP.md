@@ -32,3 +32,6 @@ The full plan is in [`js/roadmap.js`](js/roadmap.js): 30 parts covering the whol
   tradition.
 - `activity`: 3 quiz questions (Easy → Medium → Harder), one craft, one dinner question.
 - Stay faithful to the text. Keep battles and sad scenes gentle: describe courage, not violence.
+
+## Telugu audio
+After writing a part, run `python tools/make-audio.py` to record its Telugu audio (one MP3 per paragraph), then `node tools/add-part.mjs`, then commit the new `audio/` files with the part.
